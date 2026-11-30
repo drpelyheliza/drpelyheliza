@@ -1,41 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-
-  <url>
-    <loc>https://drpelyheliza.github.io/drpelyheliza/index.html</loc>
-    <lastmod>2025-11-28T05:17:26+00:00</lastmod>
-  </url>
-
-  <url>
-    <loc>https://drpelyheliza.github.io/drpelyheliza/szakmai.html</loc>
-    <lastmod>2025-11-28T05:17:26+00:00</lastmod>
-  </url>
-
-
-   <url>
-    <loc>https://drpelyheliza.github.io/drpelyheliza/kalandok.html</loc>
-    <lastmod>2025-11-28T05:17:26+00:00</lastmod>
-  </url>
-
-  <url>
-    <loc>https://drpelyheliza.github.io/drpelyheliza/ushuaia.html</loc>
-    <lastmod>2025-11-28T05:17:26+00:00</lastmod>
-  </url>
-
-  <url>
-    <loc>https://drpelyheliza.github.io/drpelyheliza/Sydney_AyersRock_BlueMountains_Canberra_Melbourne.html</loc>
-    <lastmod>2025-11-28T05:17:26+00:00</lastmod>
-  </url>
-
-  <url>
-    <loc>https://drpelyheliza.github.io/drpelyheliza/Antarctica.html</loc>
-    <lastmod>2025-11-28T05:17:26+00:00</lastmod>
-  </url>
-
-  <url>
-    <loc>https://drpelyheliza.github.io/drpelyheliza/Tasmania.html</loc>
-    <lastmod>2025-11-28T05:17:26+00:00</lastmod>
-  </url>
-
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/kalandok.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/szakmai.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/ushuaia.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/Tasmania.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/Sydney_AyersRock_BlueMountains_Canberra_Melbourne.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/Mount_Kosciuszko.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/D%C3%A9l_%C3%9Aj-Z%C3%A9land_KeletiPart.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/D%C3%A9l_%C3%9Aj-Z%C3%A9land_NyugatiPart.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/%C3%89szak_%C3%9Aj-Z%C3%A9land.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/Baku.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/Kilimandzs%C3%A1r%C3%B3.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/Gr%C3%BAzia.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/Spitzberg%C3%A1k.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/Gr%C3%B6nland.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/%C3%9Czbegiszt%C3%A1n.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/Triglav.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/Feldolgozas_alatt.html</loc></url>
+  <url><loc>https://drpelyheliza.github.io/drpelyheliza/Island_Peak.html</loc></url>
 </urlset>
