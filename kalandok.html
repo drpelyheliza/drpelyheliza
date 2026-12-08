@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  <meta name="description" content="Dr. Pelyhe Liza utazási blogja: 7 kontinens, több mint 10 év utazás. Antarktisz, Kilimandzsáró, Grönland, Spitzbergák, Mount Kosciuszko. Személyes élmények, fotók, történetek.">
-  <meta name="keywords" content="utazás, 7 kontinens, Antarktisz, Kilimandzsáró, Grönland, Spitzbergák, Mount Kosciuszko, Pelyhe Liza">
+  <meta name="description" content="Dr. Pelyhe Liza utazási blogja: 7 kontinens, több mint 10 év utazás. Antarktisz, Kilimandzsáró, Grönland, Spitzbergák, Mount Kosciuszko, Island Peak. Személyes élmények, fotók, történetek.">
+  <meta name="keywords" content="utazás, 7 kontinens, Antarktisz, Kilimandzsáró, Grönland, Spitzbergák, Mount Kosciuszko, Island Peak, Pelyhe Liza">
   <meta name="author" content="Pelyhe Liza">
   <meta property="og:title" content="Kalandok • 7 Kontinens • Dr. Pelyhe Liza">
   <meta property="og:description" content="Utazási blog: 7 kontinens, több mint 10 év utazás. Antarktisz, Kilimandzsáró, Grönland, Spitzbergák, Mount Kosciuszko. Fedezd fel a világot velem!">
-  <meta property="og:image" content="https://drive.google.com/uc?id=1_UhLBZp1IS8UypOtwJJr0L4I5UOD0NUF">
+  <meta property="og:image" content="https://lh3.googleusercontent.com/d/1_UhLBZp1IS8UypOtwJJr0L4I5UOD0NUF">
   <meta property="og:type" content="website">
   <title>Kalandok • 7 Kontinens • Dr. Pelyhe Liza</title>
   
@@ -25,6 +25,7 @@
   --dark: #0a2540;
   --light: #f8f9fa;
   --gray: #6b7280;
+  --border: #e5e7eb;
 }
 
 * {
@@ -35,93 +36,9 @@
 
 body {
   font-family: 'Crimson Text', serif;
-  line-height: 1.7;
+  line-height: 1.65;
   color: var(--dark);
   background: var(--light);
-}
-
-/* HERO */
-.hero {
-  position: relative;
-  height: 75vh;
-  min-height: 600px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  background: linear-gradient(135deg, #0f4c75 0%, #0a2540 100%);
-}
-
-.hero-bg-iframe {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 100vw;
-  height: 100vh;
-  min-width: 100%;
-  min-height: 100%;
-  transform: translate(-50%, -50%) scale(1.1);
-  pointer-events: none;
-  opacity: 0.35;
-  z-index: 0;
-}
-
-.hero-bg-iframe iframe {
-  width: 100%;
-  height: 100%;
-  border: none;
-}
-
-.hero-content {
-  position: relative;
-  z-index: 2;
-  text-align: center;
-  color: white;
-  max-width: 900px;
-  padding: 0 30px;
-}
-
-.hero h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(2.5rem, 7vw, 4.5rem);
-  font-weight: 900;
-  margin-bottom: 20px;
-  text-shadow: 0 4px 20px rgba(0,0,0,0.5);
-}
-
-.hero p {
-  font-size: clamp(1.2rem, 3vw, 1.6rem);
-  opacity: 0.95;
-  font-style: italic;
-  margin-bottom: 50px;
-}
-
-.stats {
-  display: flex;
-  justify-content: center;
-  gap: 50px;
-  flex-wrap: wrap;
-  margin-top: 40px;
-}
-
-.stat-item {
-  text-align: center;
-}
-
-.stat-number {
-  font-family: 'Playfair Display', serif;
-  font-size: 3.5rem;
-  font-weight: 700;
-  color: white;
-  display: block;
-  text-shadow: 0 4px 20px rgba(0,0,0,0.5);
-}
-
-.stat-label {
-  font-size: 1.1rem;
-  color: white;
-  margin-top: 10px;
-  opacity: 0.9;
 }
 
 /* NAV */
@@ -134,9 +51,9 @@ nav {
   gap: 25px;
   justify-content: center;
   z-index: 10;
-  padding: 25px 30px;
-  background: rgba(0,0,0,0.2);
-  backdrop-filter: blur(10px);
+  padding: 18px 30px;
+  background: rgba(10, 37, 64, 0.35);
+  backdrop-filter: blur(8px);
 }
 
 nav a {
@@ -144,88 +61,272 @@ nav a {
   text-decoration: none;
   font-weight: 600;
   font-size: 1.05rem;
-  transition: all 0.3s ease;
-  text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  transition: color 0.25s ease;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.4);
 }
 
-nav a:hover {
-  color: var(--accent);
+nav a:hover, nav a.active {
+  color: #90e0ef;
 }
 
-/* CONTAINER */
+/* KOMPAKT HERO A PINGVINEKKEL */
+.hero {
+  position: relative;
+  min-height: 360px;
+  height: 44vh;
+  max-height: 460px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--dark);
+  background-image: 
+    linear-gradient(to bottom, rgba(10, 37, 64, 0.45) 0%, rgba(15, 76, 117, 0.65) 100%),
+    url('https://lh3.googleusercontent.com/d/1_UhLBZp1IS8UypOtwJJr0L4I5UOD0NUF');
+  background-size: cover;
+  background-position: center 45%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  max-width: 850px;
+  padding: 55px 24px 15px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.2rem, 5.5vw, 3.6rem);
+  font-weight: 900;
+  margin-bottom: 6px;
+  text-shadow: 0 3px 15px rgba(0,0,0,0.55);
+  letter-spacing: 0.5px;
+}
+
+.hero p.subtitle {
+  font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+  opacity: 0.95;
+  font-style: italic;
+  margin-bottom: 22px;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.stats {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 36px;
+  background: rgba(10, 37, 64, 0.45);
+  backdrop-filter: blur(6px);
+  padding: 10px 32px;
+  border-radius: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat-item {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.stat-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: white;
+}
+
+.stat-label {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* CONTAINER & HEADINGS */
 .container {
-  max-width: 1200px;
+  max-width: 1160px;
   margin: 0 auto;
 }
 
 .section-title {
   font-family: 'Playfair Display', serif;
-  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-size: clamp(1.9rem, 4.5vw, 2.7rem);
   text-align: center;
-  margin-bottom: 40px;
+  margin-bottom: 10px;
   font-weight: 700;
+  color: var(--primary);
 }
 
-/* MAP SECTION */
+.section-desc {
+  text-align: center;
+  font-size: 1.15rem;
+  margin-bottom: 28px;
+  color: var(--gray);
+}
+
+/* MAP SECTION - AZONNAL LÁTHATÓ */
 .map-section {
-  padding: 80px 30px 100px;
+  padding: 45px 24px 60px;
   background: white;
+  border-bottom: 1px solid var(--border);
 }
 
 #map {
-  height: 700px;
+  height: 580px;
   border-radius: 12px;
-  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  box-shadow: 0 8px 30px rgba(10, 37, 64, 0.08);
+  border: 1px solid var(--border);
 }
 
 .popup-list {
-  margin: 0;
+  margin: 6px 0 0;
   padding: 0;
 }
 
 .popup-list li {
   list-style: none;
-  margin: 4px 0;
+  margin: 5px 0;
+}
+
+.popup-list a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.popup-list a:hover {
+  text-decoration: underline;
+}
+
+/* STORIES GRID (SEO + ESZTÉTIKUS KÁRTYÁK) */
+.stories-section {
+  padding: 60px 24px 80px;
+}
+
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 18px;
+  list-style: none;
+}
+
+.story-card {
+  background: white;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  display: flex;
+}
+
+.story-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(15, 76, 117, 0.1);
+  border-color: var(--accent);
+}
+
+.story-card a {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  padding: 20px 22px;
+  text-decoration: none;
+  color: var(--dark);
+}
+
+.story-region {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.story-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.22rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--dark);
+  margin-bottom: 12px;
+}
+
+.story-read {
+  font-size: 0.95rem;
+  color: var(--primary);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.story-card:hover .story-read {
+  color: var(--accent);
 }
 
 /* FOOTER */
 footer {
   background: var(--dark);
   color: white;
-  padding: 40px 30px;
+  padding: 35px 24px;
   text-align: center;
+  font-size: 1.05rem;
 }
 
 footer a {
-  color: white;
+  color: #90e0ef;
   text-decoration: none;
 }
 
 footer a:hover {
-  color: var(--accent);
+  text-decoration: underline;
 }
 
 @media (max-width: 768px) {
   nav {
     flex-wrap: wrap;
-    gap: 12px;
-    padding: 15px;
+    gap: 14px;
+    padding: 12px 15px;
   }
   
   nav a {
     font-size: 0.95rem;
   }
+
+  .hero {
+    min-height: 290px;
+    height: 38vh;
+  }
   
   .hero-content {
-    padding-top: 80px;
+    padding-top: 52px;
+  }
+
+  .hero p.subtitle {
+    margin-bottom: 14px;
   }
   
   .stats {
-    gap: 30px;
+    gap: 20px;
+    padding: 7px 20px;
+  }
+
+  .stat-number {
+    font-size: 1.5rem;
+  }
+
+  .map-section {
+    padding: 30px 16px 45px;
   }
   
   #map {
-    height: 500px;
+    height: 420px;
+  }
+
+  .stories-section {
+    padding: 45px 16px 60px;
   }
 }
 </style>
@@ -246,66 +347,202 @@ footer a:hover {
 <section class="hero">
   <nav>
     <a href="index.html">Főoldal</a>
-    <a href="kalandok.html">Kalandok</a>
-    <a href="szakmai.html">Szakmai oldal</a>
+    <a href="kalandok.html" class="active">Kalandok</a>
+    <a href="szakmai.html">Statisztika</a>
+    <!-- <a href="eloadasok.html">Előadások</a>
+    <a href="media.html">Média</a> -->
   </nav>
-  
-  <div class="hero-bg-iframe">
-    <iframe src="https://drive.google.com/file/d/1_UhLBZp1IS8UypOtwJJr0L4I5UOD0NUF/preview" allow="autoplay"></iframe>
-  </div>
   
   <div class="hero-content">
     <h1>Kalandok</h1>
-    <p>Minden jelölő egy utazás története</p>
+    <p class="subtitle">Minden jelölő egy utazás története</p>
     
     <div class="stats">
       <div class="stat-item">
         <span class="stat-number">7</span>
-        <span class="stat-label">Kontinens</span>
+        <span class="stat-label">kontinens</span>
       </div>
       <div class="stat-item">
         <span class="stat-number">10+</span>
-        <span class="stat-label">Év utazás</span>
+        <span class="stat-label">év utazás</span>
       </div>
     </div>
-    
-    <p style="margin-top: 30px; font-size: 1.15rem; opacity: 0.9;">Kattints a térképre és fedezd fel az útjaimat</p>
   </div>
 </section>
 
 <!-- MAP -->
 <section class="map-section">
   <div class="container">
-    <h2 class="section-title" style="color: var(--primary);">Interaktív térkép</h2>
-    <p style="text-align: center; font-size: 1.2rem; margin-bottom: 40px; color: var(--gray);">Kattints a jelölőkre és fedezd fel az útjaimat</p>
+    <h2 class="section-title">Interaktív térkép</h2>
+    <p class="section-desc">Kattints a jelölőkre, és nyisd meg az adott úti beszámolót</p>
     <div id="map"></div>
   </div>
 </section>
 
-<section class="container" style="padding:60px 30px">
-  <h2 class="section-title">Összes utazási történet</h2>
-  <ul>
-    <li><a href="https://drpelyheliza.github.io/drpelyheliza/ushuaia.html">A világ végén - Antarctica előtti napok</a></li>
-    <li><a href="https://drpelyheliza.github.io/drpelyheliza/Tasmania.html">Hobart - Port Arthur - CapeRaoul - Növények_és_Állatok</a></li>
-    <li><a href="https://drpelyheliza.github.io/drpelyheliza/Sydney_AyersRock_BlueMountains_Canberra_Melbourne.html">Sydney - AyersRock - BlueMountains - Canberra - Melbourne</a></li>
-    <li><a href="https://drpelyheliza.github.io/drpelyheliza/Mount_Kosciuszko.html">Mount Kosciuszko (2228m)</a></li>
-    <li><a href="https://drpelyheliza.github.io/drpelyheliza/D%C3%A9l_%C3%9Aj-Z%C3%A9land_KeletiPart.html">Új-Zéland déli szigete – Keleti part és sziget átkelés</a></li>
-    <li><a href="https://drpelyheliza.github.io/drpelyheliza/D%C3%A9l_%C3%9Aj-Z%C3%A9land_NyugatiPart.html">Új-Zéland déli szigete – Nyugati part</a></li>
-    <li><a href="https://drpelyheliza.github.io/drpelyheliza/%C3%89szak_%C3%9Aj-Z%C3%A9land.html">Rotorua-Auckland-Hobbiton</a></li>
-    <li><a href="https://drpelyheliza.github.io/drpelyheliza/Baku.html">Baku - Gobusztán  - Absheron-félsziget</a></li>
-    <li><a href="https://drpelyheliza.github.io/drpelyheliza/Kilimandzsáró.html">Kilimandzsáró (5895m)</a></li>
-    <li><a href="https://drpelyheliza.github.io/drpelyheliza/Grúzia.html">Tbiliszi - Kazbegi - Uplistsikhe</a></li>
-    <li><a href="https://drpelyheliza.github.io/drpelyheliza/Spitzbergák.html">Spitzbergák</a></li>
-    <li><a href="https://drpelyheliza.github.io/drpelyheliza/Grönland.html">Grönland</a></li>
-    <li><a href="https://drpelyheliza.github.io/drpelyheliza/Üzbegisztán.html">Üzbegisztán</a></li>
-    <li><a href="https://drpelyheliza.github.io/drpelyheliza/Triglav.html">Téli Triglav (2864m)</a></li>
-    <li><a href="https://drpelyheliza.github.io/drpelyheliza/Island_Peak.html">Island Peak (6160m)</a></li>
-  </ul>
+<!-- STORIES GRID (SEO + VIZUÁLIS ÁTTEKINTÉS) -->
+<section class="stories-section">
+  <div class="container">
+    <h2 class="section-title">Úti beszámolók</h2>
+    <p class="section-desc">Válogatás az expedíciók és utazások történeteiből</p>
+    
+    <ul class="stories-grid">
+      <li class="story-card">
+        <a href="https://drpelyheliza.github.io/drpelyheliza/Island_Peak.html">
+          <div>
+            <span class="story-region">Ázsia • Nepál</span>
+            <h3 class="story-title">Island Peak (6160 m)</h3>
+          </div>
+          <span class="story-read">Beszámoló elolvasása →</span>
+        </a>
+      </li>
+
+
+      <li class="story-card">
+        <a href="https://drpelyheliza.github.io/drpelyheliza/Kilimandzsáró.html">
+          <div>
+            <span class="story-region">Afrika • Tanzánia</span>
+            <h3 class="story-title">Kilimandzsáró (5895 m)</h3>
+          </div>
+          <span class="story-read">Beszámoló elolvasása →</span>
+        </a>
+      </li>
+
+      <li class="story-card">
+        <a href="https://drpelyheliza.github.io/drpelyheliza/Mount_Kosciuszko.html">
+          <div>
+            <span class="story-region">Ausztrália</span>
+            <h3 class="story-title">Mount Kosciuszko (2228 m)</h3>
+          </div>
+          <span class="story-read">Beszámoló elolvasása →</span>
+        </a>
+      </li>
+
+      <li class="story-card">
+        <a href="https://drpelyheliza.github.io/drpelyheliza/Triglav.html">
+          <div>
+            <span class="story-region">Európa • Szlovénia</span>
+            <h3 class="story-title">Téli Triglav (2864 m)</h3>
+          </div>
+          <span class="story-read">Beszámoló elolvasása →</span>
+        </a>
+      </li>
+
+      <li class="story-card">
+        <a href="https://drpelyheliza.github.io/drpelyheliza/ushuaia.html">
+          <div>
+            <span class="story-region">Dél-Amerika • Antarktisz</span>
+            <h3 class="story-title">A világ végén – Antarktisz előtti napok</h3>
+          </div>
+          <span class="story-read">Beszámoló elolvasása →</span>
+        </a>
+      </li>
+
+      <li class="story-card">
+        <a href="https://drpelyheliza.github.io/drpelyheliza/Grönland.html">
+          <div>
+            <span class="story-region">Észak-Amerika • Arktisz</span>
+            <h3 class="story-title">Grönland</h3>
+          </div>
+          <span class="story-read">Beszámoló elolvasása →</span>
+        </a>
+      </li>
+
+      <li class="story-card">
+        <a href="https://drpelyheliza.github.io/drpelyheliza/Spitzbergák.html">
+          <div>
+            <span class="story-region">Európa • Arktisz</span>
+            <h3 class="story-title">Spitzbergák</h3>
+          </div>
+          <span class="story-read">Beszámoló elolvasása →</span>
+        </a>
+      </li>
+
+      <li class="story-card">
+        <a href="https://drpelyheliza.github.io/drpelyheliza/Tasmania.html">
+          <div>
+            <span class="story-region">Ausztrália</span>
+            <h3 class="story-title">Hobart – Port Arthur – Cape Raoul – Növények és állatok</h3>
+          </div>
+          <span class="story-read">Beszámoló elolvasása →</span>
+        </a>
+      </li>
+
+      <li class="story-card">
+        <a href="https://drpelyheliza.github.io/drpelyheliza/Sydney_AyersRock_BlueMountains_Canberra_Melbourne.html">
+          <div>
+            <span class="story-region">Ausztrália</span>
+            <h3 class="story-title">Sydney – Ayers Rock – Blue Mountains – Canberra – Melbourne</h3>
+          </div>
+          <span class="story-read">Beszámoló elolvasása →</span>
+        </a>
+      </li>
+
+      <li class="story-card">
+        <a href="https://drpelyheliza.github.io/drpelyheliza/D%C3%A9l_%C3%9Aj-Z%C3%A9land_KeletiPart.html">
+          <div>
+            <span class="story-region">Óceánia • Új-Zéland</span>
+            <h3 class="story-title">Új-Zéland déli szigete – Keleti part és szigetátkelés</h3>
+          </div>
+          <span class="story-read">Beszámoló elolvasása →</span>
+        </a>
+      </li>
+
+      <li class="story-card">
+        <a href="https://drpelyheliza.github.io/drpelyheliza/D%C3%A9l_%C3%9Aj-Z%C3%A9land_NyugatiPart.html">
+          <div>
+            <span class="story-region">Óceánia • Új-Zéland</span>
+            <h3 class="story-title">Új-Zéland déli szigete – Nyugati part</h3>
+          </div>
+          <span class="story-read">Beszámoló elolvasása →</span>
+        </a>
+      </li>
+
+      <li class="story-card">
+        <a href="https://drpelyheliza.github.io/drpelyheliza/%C3%89szak_%C3%9Aj-Z%C3%A9land.html">
+          <div>
+            <span class="story-region">Óceánia • Új-Zéland</span>
+            <h3 class="story-title">Rotorua – Auckland – Hobbiton</h3>
+          </div>
+          <span class="story-read">Beszámoló elolvasása →</span>
+        </a>
+      </li>
+
+      <li class="story-card">
+        <a href="https://drpelyheliza.github.io/drpelyheliza/Üzbegisztán.html">
+          <div>
+            <span class="story-region">Ázsia • Selyemút</span>
+            <h3 class="story-title">Üzbegisztán</h3>
+          </div>
+          <span class="story-read">Beszámoló elolvasása →</span>
+        </a>
+      </li>
+
+      <li class="story-card">
+        <a href="https://drpelyheliza.github.io/drpelyheliza/Grúzia.html">
+          <div>
+            <span class="story-region">Kaukázus</span>
+            <h3 class="story-title">Tbiliszi – Kazbegi – Uplistsikhe</h3>
+          </div>
+          <span class="story-read">Beszámoló elolvasása →</span>
+        </a>
+      </li>
+
+      <li class="story-card">
+        <a href="https://drpelyheliza.github.io/drpelyheliza/Baku.html">
+          <div>
+            <span class="story-region">Kaukázus • Azerbajdzsán</span>
+            <h3 class="story-title">Baku – Gobusztán – Absheron-félsziget</h3>
+          </div>
+          <span class="story-read">Beszámoló elolvasása →</span>
+        </a>
+      </li>
+    </ul>
+  </div>
 </section>
 
 <!-- FOOTER -->
 <footer>
-  © 2025 Dr. Pelyhe Liza • <a href="mailto:lizapelyhe.dr@mensa.hu">lizapelyhe.dr@mensa.hu</a>
+  © 2026 Dr. Pelyhe Liza • <a href="mailto:lizapelyhe.dr@mensa.hu">lizapelyhe.dr@mensa.hu</a>
 </footer>
 
 <script>
