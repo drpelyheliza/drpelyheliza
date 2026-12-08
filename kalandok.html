@@ -69,7 +69,7 @@ nav a:hover, nav a.active {
   color: #90e0ef;
 }
 
-/* KOMPAKT HERO A PINGVINEKKEL */
+/* KOMPAKT HERO VALÓDI KÉPPEL */
 .hero {
   position: relative;
   min-height: 360px;
@@ -80,11 +80,23 @@ nav a:hover, nav a.active {
   justify-content: center;
   overflow: hidden;
   background-color: var(--dark);
-  background-image: 
-    linear-gradient(to bottom, rgba(10, 37, 64, 0.45) 0%, rgba(15, 76, 117, 0.65) 100%),
-    url('https://lh3.googleusercontent.com/d/1_UhLBZp1IS8UypOtwJJr0L4I5UOD0NUF');
-  background-size: cover;
-  background-position: center 45%;
+}
+
+.hero-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  z-index: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(10, 37, 64, 0.45) 0%, rgba(15, 76, 117, 0.65) 100%);
+  z-index: 1;
 }
 
 .hero-content {
@@ -349,9 +361,17 @@ footer a:hover {
     <a href="index.html">Főoldal</a>
     <a href="kalandok.html" class="active">Kalandok</a>
     <a href="szakmai.html">Statisztika</a>
-    <!-- <a href="eloadasok.html">Előadások</a>
-    <a href="media.html">Média</a> -->
+    <a href="eloadasok.html">Előadások</a>
+    <a href="media.html">Média</a>
   </nav>
+
+  <img
+    class="hero-bg-img"
+    src="https://lh3.googleusercontent.com/d/1_UhLBZp1IS8UypOtwJJr0L4I5UOD0NUF"
+    alt="Pingvinek az Antarktiszon – Dr. Pelyhe Liza 7 kontinens utazásai"
+    loading="eager"
+  >
+  <div class="hero-overlay"></div>
   
   <div class="hero-content">
     <h1>Kalandok</h1>
