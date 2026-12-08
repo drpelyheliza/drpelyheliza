@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="description" content="Dr. Pelyhe Liza médiamegjelenései és előadásai: Budai Polgár, II. kerületi Önkormányzat, Kapás utcai Szakrendelő, Mensa HungarIQa, DR. Neszmélyi Emil.">
+  <meta name="keywords" content="média, sajtó, előadások, Budai Polgár, Mensa HungarIQa, Kilimandzsáró, Island Peak, Pelyhe Liza">
+  <meta name="author" content="Pelyhe Liza">
+  <meta property="og:title" content="Média • 7 Kontinens • 6000m+ • Dr. Pelyhe Liza">
+  <meta property="og:description" content="Sajtómegjelenések, közéleti bejegyzések és előadások a 7 kontinensről és a magashegyi expedíciókról.">
+  <meta property="og:image" content="https://lh3.googleusercontent.com/d/1_IsOjHqBLXbR8yLhREyFuRZ5vihqaL9q">
+  <meta property="og:type" content="website">
+  <title>Média • 7 Kontinens • 6000m+ • Dr. Pelyhe Liza</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
+
+:root {
+  --primary: #0f4c75;
+  --accent: #3282b8;
+  --talk: #0e7490;
+  --talk-bg: #f0f9ff;
+  --dark: #0a2540;
+  --light: #f8f9fa;
+  --gray: #6b7280;
+  --muted: #5b6573;
+  --border: #e5e7eb;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Crimson Text', serif;
+  line-height: 1.65;
+  color: var(--dark);
+  background: var(--light);
+}
+
+/* NAV – megegyezik a kalandok.html-lel */
+nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  z-index: 10;
+  padding: 18px 30px;
+  background: rgba(10, 37, 64, 0.35);
+  backdrop-filter: blur(8px);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: color 0.25s ease;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.4);
+}
+
+nav a:hover, nav a.active {
+  color: #90e0ef;
+}
+
+/* KOMPAKT HERO VALÓDI KÉPPEL – megegyezik a kalandok.html-lel */
+.hero {
+  position: relative;
+  min-height: 360px;
+  height: 44vh;
+  max-height: 460px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--dark);
+}
+
+.hero-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  z-index: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(10, 37, 64, 0.45) 0%, rgba(15, 76, 117, 0.65) 100%);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  max-width: 850px;
+  padding: 55px 24px 15px;
+}
+
+/* Én tettem bele pluszban a felirat miatt */
+.hero-caption {
+  position: absolute;
+  right: 16px;
+  bottom: 10px;
+  z-index: 2;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.82);
+  background: rgba(10, 37, 64, 0.45);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+/* Én tettem bele pluszban a felirat miatt */
+
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.2rem, 5.5vw, 3.6rem);
+  font-weight: 900;
+  margin-bottom: 6px;
+  text-shadow: 0 3px 15px rgba(0,0,0,0.55);
+  letter-spacing: 0.5px;
+}
+
+.hero p.subtitle {
+  font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+  opacity: 0.95;
+  font-style: italic;
+  margin-bottom: 0;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+/* INQUIRY STRIP */
+.media-inquiry-strip {
+  background: #eef4f8;
+  border-bottom: 1px solid #d5e2ec;
+  padding: 13px 24px;
+  text-align: center;
+  font-size: 1.05rem;
+  color: var(--dark);
+}
+
+.media-inquiry-strip a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.media-inquiry-strip a:hover {
+  text-decoration: underline;
+}
+
+/* MEDIA SECTION & CARDS */
+.media-section {
+  padding: 48px 24px 76px;
+  background: var(--light);
+}
+
+.media-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 28px;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.legend-swatch.press {
+  background: var(--accent);
+}
+
+.legend-swatch.talk {
+  background: var(--talk);
+}
+
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(315px, 1fr));
+  gap: 18px;
+  list-style: none;
+}
+
+.m-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.m-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(15, 76, 117, 0.1);
+  border-color: var(--accent);
+}
+
+.m-card--talk {
+  border-top-color: var(--talk);
+  background: var(--talk-bg);
+}
+
+.m-card--talk:hover {
+  border-color: var(--talk);
+  box-shadow: 0 10px 24px rgba(194, 120, 3, 0.12);
+}
+
+.m-card--upcoming {
+  border-style: dashed;
+  border-top-style: solid;
+}
+
+.m-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.m-card--talk .m-meta {
+  color: var(--talk);
+}
+
+.m-year {
+  color: var(--muted);
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
+.m-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.22rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.m-desc {
+  font-size: 1.02rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+
+.m-footer {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--primary);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: auto;
+}
+
+.m-card--talk .m-footer {
+  color: #0e7490;
+}
+
+.m-footer a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.m-footer a:hover {
+  text-decoration: underline;
+  color: var(--accent);
+}
+
+.m-note {
+  color: var(--muted);
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* FOOTER – megegyezik a kalandok.html-lel */
+footer {
+  background: var(--dark);
+  color: white;
+  padding: 35px 24px;
+  text-align: center;
+  font-size: 1.05rem;
+}
+
+footer a {
+  color: #90e0ef;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 12px 15px;
+  }
+
+  nav a {
+    font-size: 0.95rem;
+  }
+
+  .hero {
+    min-height: 290px;
+    height: 38vh;
+  }
+
+  .hero-content {
+    padding-top: 52px;
+  }
+
+  .media-section {
+    padding: 32px 16px 56px;
+  }
+}
+</style>
+</head>
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7ZN25955BY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-7ZN25955BY');
+</script>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <nav>
+    <a href="index.html">Főoldal</a>
+    <a href="kalandok.html">Kalandok</a>
+    <a href="szakmai.html">Statisztika</a>
+    <!-- <a href="eloadasok.html">Előadások</a> -->
+    <a href="media.html" class="active">Média</a>
+  </nav>
+
+  <img
+    class="hero-bg-img"
+    src="https://lh3.googleusercontent.com/d/1_IsOjHqBLXbR8yLhREyFuRZ5vihqaL9q"
+    alt="Előadás a Kapás utcai Szakrendelőben – Asztmásként Afrika tetején"
+    loading="eager"
+  >
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1>Média</h1>
+    <p class="subtitle">Megjelenések, bejegyzések és előadások</p>
+  </div>
+  <!-- én tettem bele feliratnak -->
+  <span class="hero-caption">Fotó: Kapás utcai Szakrendelő</span>
+</section>
+
+<div class="media-inquiry-strip">
+  Médiamegkeresés, előadásszervezés: <a href="mailto:lizapelyhe.dr@mensa.hu">lizapelyhe.dr@mensa.hu</a>
+</div>
+
+<section class="media-section">
+  <div class="container">
+    <div class="media-legend" aria-hidden="true">
+      <span class="legend-item"><span class="legend-swatch press"></span>Sajtó és bejegyzések</span>
+      <span class="legend-item"><span class="legend-swatch talk"></span>Előadások</span>
+    </div>
+
+    <ul class="media-grid">
+      <li class="m-card m-card--upcoming">
+        <div>
+          <div class="m-meta">
+            <span>Budai Polgár • Hamarosan</span>
+            <span class="m-year">2026. dec.</span>
+          </div>
+          <h2 class="m-title">Új lapszám megjelenés alatt</h2>
+          <p class="m-desc">Következő megjelenés a Budai Polgárban (várhatóan december 13-án).</p>
+        </div>
+        <div class="m-footer">
+          <span class="m-note">Link a megjelenés után kerül fel</span>
+        </div>
+      </li>
+
+      <li class="m-card">
+        <div>
+          <div class="m-meta">
+            <span>Dr. Neszmélyi Emil</span>
+            <span class="m-year">2026</span>
+          </div>
+          <h2 class="m-title">„Magyar Island Peak siker asztmásan”</h2>
+          <p class="m-desc">Dr. Neszmélyi Emil kétszeres Everestmászó explorer gratulálő posztja az Island Peak (6160m) sikeremhez</p>
+        </div>
+        <div class="m-footer">
+          <a href="https://www.facebook.com/emilclimbs/posts/-%EF%B8%8F-magyar-island-peak-siker-asztm%C3%A1san-pelyhe-liz%C3%A1nak-j%C3%A1r-a-gratul%C3%A1ci%C3%B3-%E2%84%B9%EF%B8%8F-liza-as/1779903540809671/" target="_blank" rel="noopener">Facebook-bejegyzés →</a>
+        </div>
+      </li>
+
+      <li class="m-card">
+        <div>
+          <div class="m-meta">
+            <span>Budai Polgár • 2026/11</span>
+            <span class="m-year">2026</span>
+          </div>
+          <h2 class="m-title">„Új magasságokban a kerület zászlaja”</h2>
+          <p class="m-desc">Cikk a Weissmies és a Mont Blanc alpesi mászásairól a lapszám 19. oldalán.</p>
+        </div>
+        <div class="m-footer">
+          <a href="https://budaipolgar.hu/wp-content/uploads/2026/07/2026_11.pdf" target="_blank" rel="noopener">Lapszám (PDF) →</a>
+        </div>
+      </li>
+
+      <li class="m-card m-card--talk">
+        <div>
+          <div class="m-meta">
+            <span>Mensa HungarIQa</span>
+            <span class="m-year">2026</span>
+          </div>
+          <h2 class="m-title">A világ végén – Antarktisz</h2>
+          <p class="m-desc">Klubelőadás a hetedik kontinensről.</p>
+        </div>
+        <div class="m-footer">
+          <span class="m-note">Belső klubelőadás</span>
+        </div>
+      </li>
+
+      <li class="m-card m-card--talk">
+        <div>
+          <div class="m-meta">
+            <span>II. ker. Szakrendelő</span>
+            <span class="m-year">2026</span>
+          </div>
+          <h2 class="m-title">Előadás a Kapás utcai Szakrendelőben</h2>
+          <p class="m-desc">Közös program Dr. Huszár Tamás főorvossal a Kilimandzsáróról és az asztmáról.</p>
+        </div>
+        <div class="m-footer">
+          <a href="https://www.facebook.com/share/p/1ThdmPB853/" target="_blank" rel="noopener">Beszámoló →</a>
+        </div>
+      </li>
+
+      <li class="m-card m-card--talk">
+        <div>
+          <div class="m-meta">
+            <span>Mensa HungarIQa</span>
+            <span class="m-year">2026</span>
+          </div>
+          <h2 class="m-title">A világ szélén – Tavaszi kalandok −20 °C-ban a Spitzbergákon és Grönlandon</h2>
+          <p class="m-desc">Klubelőadás sarkvidéki utazásokról és hideg körülményekről.</p>
+        </div>
+        <div class="m-footer">
+          <span class="m-note">Belső klubelőadás</span>
+        </div>
+      </li>
+
+      <li class="m-card">
+        <div>
+          <div class="m-meta">
+            <span>Budai Polgár • 2026/6</span>
+            <span class="m-year">2026</span>
+          </div>
+          <h2 class="m-title">„Budáról a világ minden tájára”</h2>
+          <p class="m-desc">Címlap és interjú a 21. oldalon a Kilimandzsáróról, diplomákról és a 7 kontinensről.</p>
+        </div>
+        <div class="m-footer">
+          <a href="https://budaipolgar.hu/wp-content/uploads/2026/04/2026_06.pdf" target="_blank" rel="noopener">Lapszám (PDF) →</a>
+        </div>
+      </li>
+
+      <li class="m-card m-card--talk">
+        <div>
+          <div class="m-meta">
+            <span>Mensa HungarIQa</span>
+            <span class="m-year">2026</span>
+          </div>
+          <h2 class="m-title">Asztmásként Afrika tetején (Kilimandzsáró – 5895 m)</h2>
+          <p class="m-desc">Klubelőadás a felkészülésről és az 5895 méteres csúcsról.</p>
+        </div>
+        <div class="m-footer">
+          <span class="m-note">Belső klubelőadás</span>
+        </div>
+      </li>
+
+      <li class="m-card">
+        <div>
+          <div class="m-meta">
+            <span>Őrsi Gergely</span>
+            <span class="m-year">2026</span>
+          </div>
+          <h2 class="m-title">A II. kerület zászlaja a Kilimandzsárón</h2>
+          <p class="m-desc">Polgármesteri bejegyzés a kerület zászlajának csúcsra juttatásáról.</p>
+        </div>
+        <div class="m-footer">
+          <a href="https://www.facebook.com/orsigergely2kerulet/posts/dr-pelyhe-liz%C3%A1nak-k%C3%B6sz%C3%B6nhet%C5%91en-feljutott-a-kilimandzs%C3%A1r%C3%B3ra-a-ii-ker%C3%BClet-z%C3%A1szl%C3%B3ja/1547514370709399/" target="_blank" rel="noopener">Facebook-bejegyzés →</a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Dr. Pelyhe Liza • <a href="mailto:lizapelyhe.dr@mensa.hu">lizapelyhe.dr@mensa.hu</a>
+</footer>
+
+</body>
+</html>
