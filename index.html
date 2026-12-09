@@ -38,6 +38,38 @@ body {
   overflow-x: hidden;
 }
 
+    /* NAV */
+    nav {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      gap: 25px;
+      justify-content: center;
+      flex-wrap: wrap;
+      z-index: 10;
+      padding: 18px 30px;
+      background: rgba(10, 37, 64, 0.35);
+      backdrop-filter: blur(8px);
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      transition: color 0.25s ease;
+      text-shadow: 0 1px 6px rgba(0,0,0,0.4);
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #90e0ef;
+    }
+
+
+
 /* HERO SECTION */
 .hero {
   position: relative;
@@ -537,6 +569,15 @@ footer {
 
 <body>
 
+  <nav aria-label="Fő navigáció">
+    <a href="index.html" class="active">Főoldal</a>
+    <a href="kalandok.html">Kalandok</a>
+    <a href="adatelemzes.html">Adatelemzés</a>
+    <a href="eloadas.html" >Előadások</a>
+    <a href="media.html">Média</a>
+  </nav>
+
+
 <!-- HERO SECTION -->
 <section class="hero">
   <div class="hero-bg-iframe">
@@ -546,8 +587,8 @@ footer {
     <h1>7 Kontinens.<br>PhD.<br>Adatelemzés.</h1>
     <p>Statisztikus nappal, felfedező éjjel-nappal.<br>A Spitzbergáktól a Kilimandzsárón át az Antarktiszig.</p>
     <div class="cta-buttons">
-      <a href="szakmai.html" class="btn btn-primary">📊 Statisztikai Elemzés</a>
-      <a href="kalandok.html" class="btn btn-secondary">🌍 Kalandjaim</a>
+      <a href="szakmai.html" class="btn btn-primary">📊 Adatelemzés</a>
+      <a href="eloadas.html" class="btn btn-secondary">🌍 Előadások</a>
     </div>
   </div>
   <div class="scroll-indicator">
@@ -698,10 +739,12 @@ footer {
 <footer>
   <div class="container">
     <div class="footer-links">
-      <a href="szakmai.html">Szakmai oldal</a>
+      <a href="index.html">Főoldal</a>
       <a href="kalandok.html">Kalandok</a>
+      <a href="szakmai.html">Adatelemzés</a>
+      <a href="eloadas.html">Előadások</a>
+      <a href="media.html">Média</a>
       <a href="https://www.linkedin.com/in/liza-pelyhe-phd" target="_blank">LinkedIn</a>
-      <a href="https://scholar.google.com/scholar?hl=hu&as_sdt=0%2C5&q=liza+pelyhe&btnG=" target="_blank">Google Scholar</a>
       <a href="mailto:lizapelyhe.dr@mensa.hu">Email</a>
     </div>
     <div class="footer-bottom">
