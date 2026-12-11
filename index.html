@@ -654,6 +654,80 @@ footer a:hover {
   }
 
   .hero {
+    height: auto;
+    min-height: 360px;
+    max-height: none;
+    padding: 100px 18px 46px;
+  }
+
+  .hero-content {
+    padding-top: 0;
+  }
+
+  .hero h1 {
+    margin-bottom: 10px;
+  }
+
+  .hero .subtitle {
+    margin-bottom: 20px;
+  }
+
+  .cta-buttons {
+    gap: 10px;
+  }
+
+  .btn {
+    padding: 10px 18px;
+    font-size: 0.95rem;
+  }
+
+  .hero-stats {
+    margin-top: 16px;
+    gap: 6px 14px;
+    padding: 8px 16px;
+    border-radius: 16px;
+  }
+
+  .hero-stat strong {
+    font-size: 1.15rem;
+  }
+
+  .hero-stat span {
+    font-size: 0.9rem;
+  }
+
+  .band {
+    padding: 52px 18px;
+  }
+
+  .summits a {
+    grid-template-columns: 1fr auto;
+    gap: 2px 14px;
+  }
+
+  .summit-place {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .summit-figure {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+  }
+}
+
+/* @media (max-width: 768px) {
+  nav {
+    gap: 14px;
+    padding: 12px 15px;
+  }
+
+  nav a {
+    font-size: 0.95rem;
+  }
+
+  .hero {
     min-height: 480px;
     height: 74vh;
   }
@@ -695,7 +769,7 @@ footer a:hover {
   .hero-stat strong {
     font-size: 1.4rem;
   }
-}
+} */
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -732,7 +806,7 @@ footer a:hover {
 
   <div class="hero-content">
     <h1>Dr. Pelyhe Liza</h1>
-    <p class="subtitle">Kutató-fejlesztő mérnök és adatelemző, aki mind a hét kontinensen járt – és asztmásan is feljutott 6000 méter fölé.</p>
+    <p class="subtitle">Kutató-fejlesztő mérnök és adatelemző, aki mind a hét kontinensen járt – és asztmásan feljutott 6000 méter fölé.</p>
     <div class="cta-buttons">
       <a href="szakmai.html" class="btn btn-primary">Adatelemzés</a>
       <a href="eloadasok.html" class="btn btn-secondary">Előadások</a>
