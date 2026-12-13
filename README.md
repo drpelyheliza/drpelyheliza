@@ -25,7 +25,7 @@ A projekt több fő részből áll:
 
 ## 📬 Kapcsolat
 Ha szakmai együttműködés vagy adatvizualizációs projekt érdekel:  
-**E-mail:** *lizapelyhe.dr@mensa.hu*
+**E-mail:** *liza@drpelyheliza.hu*
 
 ---
 
