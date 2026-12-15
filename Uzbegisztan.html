@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="description" content="Utazásom Üzbegisztán területén: személyes történetek, kalandok, fotók és élmények.">
+  <meta name="keywords" content="Üzbegisztán, Khiva, Bukhara, Shakhrisabz, Szamarkand, Afrosiyob, Taskent, utazás">
+  <meta name="author" content="Pelyhe Liza">
+  <meta property="og:title" content="Üzbegisztán • Kalandok • Dr. Pelyhe Liza">
+  <meta property="og:description" content="Utazásom Üzbegisztán területén: személyes történetek, kalandok, fotók és élmények.">
+  <meta property="og:image" content="https://lh3.googleusercontent.com/d/110HTdQnYHJ-RJYfaHcXkjcqcKQCDGOdW">
+  <meta property="og:type" content="website">
+  <title>Üzbegisztán • Kalandok • Dr. Pelyhe Liza</title>
+
+  <link rel="up" href="kalandok.html">
+  <link rel="prev" href="kalandok.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7ZN25955BY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7ZN25955BY');
+  </script>
+
+<style>
+:root {
+  --primary: #0f4c75;
+  --accent: #3282b8;
+  --dark: #0a2540;
+  --light: #f8f9fa;
+  --gray: #6b7280;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Crimson Text', serif;
+  line-height: 1.7;
+  color: var(--dark);
+  background: var(--light);
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 75vh;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0f4c75 0%, #0a2540 100%);
+}
+
+.hero-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.35;
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  max-width: 900px;
+  padding: 0 30px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+  font-weight: 900;
+  margin-bottom: 15px;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.hero-date {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  font-style: italic;
+}
+
+nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  z-index: 10;
+  padding: 25px 30px;
+  background: rgba(0,0,0,0.2);
+  backdrop-filter: blur(10px);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: all 0.3s ease;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* CONTENT */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 30px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: var(--primary);
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 3px solid var(--accent);
+}
+
+.story-text {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  margin-bottom: 50px;
+  max-width: 800px;
+  text-align: justify;
+}
+
+/* IMAGE GRID */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  margin: 50px 0;
+}
+
+.image-card {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.image-frame {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  position: relative;
+  overflow: hidden;
+  background: #e5e7eb;
+}
+
+.image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.image-caption {
+  padding: 15px;
+  background: white;
+  font-size: 1rem;
+  color: var(--gray);
+  font-style: italic;
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  background: var(--dark);
+  color: white;
+  padding: 40px 30px;
+  text-align: center;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px;
+  }
+
+  nav a {
+    font-size: 0.95rem;
+  }
+
+  .hero-content {
+    padding-top: 80px;
+  }
+
+  .image-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <nav>
+    <a href="index.html">Főoldal</a>
+    <a href="kalandok.html">Kalandok</a>
+    <a href="szakmai.html">Adatelemzés</a>
+    <a href="eloadasok.html">Előadások</a>
+    <a href="media.html">Média</a>
+  </nav>
+
+  <img
+    class="hero-bg-img"
+    src="https://lh3.googleusercontent.com/d/110HTdQnYHJ-RJYfaHcXkjcqcKQCDGOdW"
+    alt="Registan Square Observatory, Üzbegisztán"
+    loading="eager"
+  >
+
+  <div class="hero-content">
+    <h1>Üzbegisztán</h1>
+    <p class="hero-date">Utazás dátuma: 2018. 10. 02. - 2018. 10. 10.</p>
+  </div>
+</section>
+
+<!-- CONTENT -->
+<div class="container">
+
+  <!-- SELYEMÚT -->
+  <h2 class="section-title">A Selyemút főbb állomásai</h2>
+  <p class="story-text">
+    Üzbegisztán az első nagyobb útjaim egyike volt. Előtte orosz magán nyelvórákat vettem, hogy majd jól megértetem magamat, és nem lesz probléma az orosz nyelv hiánya mint Szibériában. Üzbegisztánban elég hamar kiderült, hogy beszélnek angolul, így csak egy két mondat erejéig használtam a tanultakat. Nagyon finomak az ételek Üzbegisztánban, és érdemes úgy készülni, hogy néhány kilóval nehezebben érkezik haza az ember. Fun fact: az ott szedett gyapotom még mindig megvan.
+  </p>
+
+  <div class="image-grid">
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1jfmwngul2E01eloNtwBFbA-05iE7BS86" alt="Üzbegisztán - Selyemút" loading="lazy">
+      </div>
+      <div class="image-caption">Üzbegisztán - Selyemút</div>
+    </div>
+  </div>
+
+  <!-- KHIVA -->
+  <h2 class="section-title">Khiva</h2>
+  <p class="story-text">
+    Khiva városát 3 repülő út plusz egy kis busz út és nulla alvás után értem el. Szabadidőmben elindultam felfedezni a várost. Sétám közben két nyolc év körüli fiúcska bökötte egymást, hogy melyikük merjen engem megszólitani. Végül odaköszöntek, de szóva elegyedni nem tudtam velük, mert félénken elrohantak. Másnap hajnalban a müezzin hangjára ébredtem, és szintén azon azon a napon reggel ment el az áram a hotelben (de reggelire visszajött).
+  </p>
+
+  <div class="image-grid">
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1ns-9igPXbrxU0WksEnvhBRN8IRe3JEwy" alt="Érkezés Üzbegisztánba Taskentbe" loading="lazy">
+      </div>
+      <div class="image-caption">Érkezés Üzbegisztánba Taskentbe</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1SZgbtuWmf1tpjiiplCLkqGiWsqH61aZp" alt="Érkezés Taskentből Urgencsbe" loading="lazy">
+      </div>
+      <div class="image-caption">Érkezés Taskentből Urgencsbe</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1VIQW0gYLFXuNWVD5fGF3nFVJy9BvS0yL" alt="Szállásom Khiva-ban" loading="lazy">
+      </div>
+      <div class="image-caption">Szállásom Khiva-ban</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1jq8k_tocB1wAB_KTKWfcbOMPuTIVZECM" alt="Khiva - Óváros fala" loading="lazy">
+      </div>
+      <div class="image-caption">Khiva - Óváros fala</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1e-aPQcuuJ4YxIYaDKig8lGS-qGjLEZL4" alt="Khiva - Óváros bejárata" loading="lazy">
+      </div>
+      <div class="image-caption">Khiva - Óváros bejárata</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1pIAf8LlhJQzGPoR_cRoaTL8L7oAgu6mS" alt="Khiva - Óváros környéke" loading="lazy">
+      </div>
+      <div class="image-caption">Khiva - Óváros környéke</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1gKqxl2-USChHQbhFSpNbOyTIFM7iPrqB" alt="Selyemút projekt" loading="lazy">
+      </div>
+      <div class="image-caption">Selyemút projekt</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1J_nhKbawmJULi3qrkOtvQmdpUSWaew-f" alt="Khiva óvárosa belülről" loading="lazy">
+      </div>
+      <div class="image-caption">Khiva óvárosa belülről</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1JRWmndZRUDmxtb2WSKNKZiJ_eK3IsuCS" alt="Irány fel a toronyba" loading="lazy">
+      </div>
+      <div class="image-caption">Irány fel a toronyba</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1xHXz1NhG-8sY1fnHhlB8zKQ2H3FCasao" alt="Khiva felülről" loading="lazy">
+      </div>
+      <div class="image-caption">Khiva felülről</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1DKraJVFU_j-p68mMnT_RKqzY4UB4GikP" alt="Khiva másik része felülről" loading="lazy">
+      </div>
+      <div class="image-caption">Khiva másik része felülről</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1wEZT8OOOitMJHRPfql_cqgjN1muVine4" alt="Zöld tészta" loading="lazy">
+      </div>
+      <div class="image-caption">Ezt a zöld tésztát bármikor meg tudnám újra enni</div>
+    </div>
+  </div>
+
+  <!-- BUKHARA -->
+  <h2 class="section-title">Bukhara</h2>
+  <p class="story-text">
+    Khiva és Bukhara között 450 km-t buszoztunk. Közben azért megálltunk itt-ott. Így készült fotó rólam, ahol a hátam mögött az Amu-darja és Türkmenisztán, meg a Kizil-kum sivatag többi része. Laza 7-8 óra alatt értük el Bukharát, ahol még este sétálgattam egyet, illetve másnap világosban is felfedeztem.
+  </p>
+
+  <div class="image-grid">
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1JLgyB5YCveNT5bIa0Y4SD60zfp5f8Jmj" alt="Át az Amu darja-n" loading="lazy">
+      </div>
+      <div class="image-caption">Át az Amu darja-n</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1zt8dqe4Ot-HZqrnTStNQMKDp7CeC2z-X" alt="Kizil-kum sivatagi pihenő" loading="lazy">
+      </div>
+      <div class="image-caption">Kizil-kum sivatagi pihenő</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1Fn5Vj5xYHFYB5ol75LRkL8RzMQaoBnni" alt="Hátam mögött az Amu-darja és Türkmenisztán" loading="lazy">
+      </div>
+      <div class="image-caption">Hátam mögött az Amu-darja és Türkmenisztán</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/10PoUvUYzUiPfIudFnfu0D_hGjsrOOJd_" alt="Bazársor Bukhara-ban" loading="lazy">
+      </div>
+      <div class="image-caption">Bazársor Bukhara-ban</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1ixvip-Xt2pq0xehrLtLcA6OVvTtdfgfr" alt="Apró vagyok a hatalmas építmény mellett" loading="lazy">
+      </div>
+      <div class="image-caption">Apró vagyok a hatalmas építmény mellett</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1nOYqDRUz-4F1Gr9zQT78zMS3WbgvhD0a" alt="Kalan Minaret" loading="lazy">
+      </div>
+      <div class="image-caption">Kalan Minaret</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1ezLnJMXxgUgsmIQdqXG6pk8StCIUP80a" alt="Nodir Devonbegi Madrasah" loading="lazy">
+      </div>
+      <div class="image-caption">Nodir Devonbegi Madrasah</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1XijGTLUhS3bz11kDs24QtAbRM1JFoZkF" alt="Mir-i-Arab Madrasa" loading="lazy">
+      </div>
+      <div class="image-caption">Mir-i-Arab Madrasa</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/17XgSlmlKHqYF2z_5I9w6m4oniyRkASun" alt="Chor Minor" loading="lazy">
+      </div>
+      <div class="image-caption">Chor Minor</div>
+    </div>
+  </div>
+
+  <!-- SHAKHRISABZ - SZAMARKAND - TASKENT -->
+  <h2 class="section-title">Shakhrisabz - Szamarkand - Afrosiab-expressz - Taskenti metró</h2>
+  <p class="story-text">
+    Bukhara és Shakhrisabz között 270 km-t buszoztam, majd onnan még 169 km volt Szamarkand. Közben kimentünk a sivatagból a Tien-san széléhez. El is múlt a nyári idő. A Szamarkand Taskent útvonalat az Afrosiab-expressz gyorsvonattal tettük meg. Megérkezésünk után még este nekiindultunk metrózni, mert azt mindenhol kipróbálom, ahol lehet.
+  </p>
+
+  <div class="image-grid">
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1qJCqUSB3M4qs1viQordsOCwuxKEB-Y2O" alt="Valahol Shakhrisabz felé" loading="lazy">
+      </div>
+      <div class="image-caption">Valahol Shakhrisabz felé</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1xHgE-FtMDBFpZuYL3PWVqqZ6tkVIiHgJ" alt="Szintén valahol Shakhrisabz felé" loading="lazy">
+      </div>
+      <div class="image-caption">Szintén valahol Shakhrisabz felé</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1f795ajIN-BYUzXV2OZhrJf1uvEPv-zhn" alt="Autópálya rendőrség" loading="lazy">
+      </div>
+      <div class="image-caption">Autópálya rendőrség</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1t6gvMVh9IQLag_Uq1ofXjdl_paaP-Z4c" alt="Shakhrisabz" loading="lazy">
+      </div>
+      <div class="image-caption">Shakhrisabz</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1q6r_-0frZ0Nbc-blPUlpxde0_b_YOXDv" alt="Ak-Saray Palace" loading="lazy">
+      </div>
+      <div class="image-caption">Ak-Saray Palace</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1oCIx_gcgZskwCjE0Vlxi77FvwdeLwKhw" alt="Gyapot" loading="lazy">
+      </div>
+      <div class="image-caption">Gyapot</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/110HTdQnYHJ-RJYfaHcXkjcqcKQCDGOdW" alt="Registan Square Observatory" loading="lazy">
+      </div>
+      <div class="image-caption">Registan Square Observatory</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1GQcWX6bxIs_cG15ZfeSBXUSjRwybF9br" alt="Registan Square" loading="lazy">
+      </div>
+      <div class="image-caption">Registan Square</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1EknCTRETFWTnOgcd4a_ZoMPTnDDaBO5O" alt="Afrosiab ásatásnál" loading="lazy">
+      </div>
+      <div class="image-caption">Afrosiab ásatásnál</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/16D1T3ujlUIDMXzNRqG86jBr0-eRNxewn" alt="Indulás Szamarkandból Taskentbe" loading="lazy">
+      </div>
+      <div class="image-caption">Indulás Szamarkandból Taskentbe</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1P76NLBvnQmy6llCRds8_6Ey5julnZevT" alt="Afrosiab-expressz" loading="lazy">
+      </div>
+      <div class="image-caption">Afrosiab-expressz</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1jHQTKusSu02gkH2DrAfxvL1bLZ8DUXO9" alt="Afrosiab-expressz még egyszer" loading="lazy">
+      </div>
+      <div class="image-caption">Afrosiab-expressz még egyszer</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1ALaHUmjm70zhhVPV9Y20fRJ8Jg9Iyner" alt="Taskenti metróállomás" loading="lazy">
+      </div>
+      <div class="image-caption">Taskenti metróállomás</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/15yJgvSQiuYyMtiBVOBmHVcDPWsKUB3Kc" alt="Gyapot kinézetű lámpás metróállomás" loading="lazy">
+      </div>
+      <div class="image-caption">Gyapot kinézetű lámpás metróállomás</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1cr7Qtrn-OLVQqognr91yi4Duo637hIyJ" alt="Üzbegisztánszkaja" loading="lazy">
+      </div>
+      <div class="image-caption">"Üzbegisztánszkaja"</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1Z_W89RYDwANjfibmZaN_Fxla5TKDz8HI" alt="Taskenti metrózás" loading="lazy">
+      </div>
+      <div class="image-caption">Taskenti metrózás</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1Vd-gQHq9lyJNBiu3ydmXhLMNK-CCaqzI" alt="Kocmonavtlar metróállomás" loading="lazy">
+      </div>
+      <div class="image-caption">"Kocmonavtlar" metróállomás</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1OIfOUgxn63EhdcXROXDKl2Jgf1RYWzK7" alt="Állomás díszítés" loading="lazy">
+      </div>
+      <div class="image-caption">Állomás díszítés</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1z3k9f0h7uIPFFEhalXaebcRxy4X4Q7N9" alt="Kocmonavtlar" loading="lazy">
+      </div>
+      <div class="image-caption">"Kocmonavtlar"</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1G1x6j-qBBvH2twc7cr6AmuFvTZqs3L9o" alt="Másik állomás díszítés" loading="lazy">
+      </div>
+      <div class="image-caption">Másik állomás díszítés</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1BdGR7TQKPns8P9vsRjxfOvEUKiG_eJT2" alt="Taskent - Khiva - Bukhara - Shakhrisabz - Szamarkand - Taskent" loading="lazy">
+      </div>
+      <div class="image-caption">Taskent - Khiva - Bukhara - Shakhrisabz - Szamarkand - Taskent</div>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Dr. Pelyhe Liza • <a href="mailto:liza@drpelyheliza.hu">liza@drpelyheliza.hu</a>
+</footer>
+
+</body>
+</html>
