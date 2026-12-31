@@ -8,16 +8,26 @@
   <meta name="author" content="Pelyhe Liza">
   <meta property="og:title" content="Island Peak • Kalandok • Dr. Pelyhe Liza">
   <meta property="og:description" content="Island Peak hegymászás: személyes történetek, kalandok, fotók és élmények.">
-  <meta property="og:image" content="https://drive.google.com/uc?id=10F8BEELivoSir_p_WmZP-nwuvZlJ7U7P">
+  <meta property="og:image" content="https://lh3.googleusercontent.com/d/10F8BEELivoSir_p_WmZP-nwuvZlJ7U7P">
   <meta property="og:type" content="website">
   <title>Island Peak • Kalandok • Dr. Pelyhe Liza</title>
 
-<link rel="up" href="kalandok.html">
-<link rel="prev" href="kalandok.html">
+  <link rel="up" href="kalandok.html">
+  <link rel="prev" href="kalandok.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7ZN25955BY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7ZN25955BY');
+  </script>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
-
 :root {
   --primary: #0f4c75;
   --accent: #3282b8;
@@ -43,7 +53,7 @@ body {
 .hero {
   position: relative;
   height: 75vh;
-  min-height: 600px;
+  min-height: 520px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -51,25 +61,14 @@ body {
   background: linear-gradient(135deg, #0f4c75 0%, #0a2540 100%);
 }
 
-.hero-bg-iframe {
+.hero-bg-img {
   position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 100vw;
-  height: 100vh;
-  min-width: 100%;
-  min-height: 100%;
-  transform: translate(-50%, -50%) scale(1.1);
-  pointer-events: none;
-  opacity: 0.35;
-  z-index: 0;
-}
-
-
-.hero-bg-iframe iframe {
+  inset: 0;
   width: 100%;
   height: 100%;
-  border: none;
+  object-fit: cover;
+  opacity: 0.35;
+  z-index: 0;
 }
 
 .hero-content {
@@ -122,7 +121,6 @@ nav a:hover {
   color: var(--accent);
 }
 
-
 /* CONTENT */
 .container {
   max-width: 1200px;
@@ -144,8 +142,7 @@ nav a:hover {
   line-height: 1.8;
   margin-bottom: 50px;
   max-width: 800px;
-  text-align:justify;
-
+  text-align: justify;
 }
 
 /* IMAGE GRID */
@@ -160,8 +157,9 @@ nav a:hover {
   position: relative;
   border-radius: 8px;
   overflow: hidden;
+  background: white;
   box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-  transition: all 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .image-card:hover {
@@ -174,12 +172,23 @@ nav a:hover {
   aspect-ratio: 4 / 3;
   position: relative;
   overflow: hidden;
+  background: #e5e7eb;
 }
 
-.image-frame iframe {
+.image-frame img {
   width: 100%;
   height: 100%;
-  border: none;
+  object-fit: cover;
+  display: block;
+}
+
+/* Álló képekhez: ugyanolyan 4:3 keret, levágás nélkül, sötét csíkkal kétoldalt */
+.image-frame.portrait {
+  background: #111827;
+}
+
+.image-frame.portrait img {
+  object-fit: contain;
 }
 
 .image-caption {
@@ -214,30 +223,21 @@ footer a:hover {
     gap: 12px;
     padding: 15px;
   }
-  
+
   nav a {
     font-size: 0.95rem;
   }
-  
+
   .hero-content {
     padding-top: 80px;
   }
-  
+
   .image-grid {
     grid-template-columns: 1fr;
   }
 }
 </style>
 </head>
-
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-7ZN25955BY"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-7ZN25955BY');
-</script>
 
 <body>
 
@@ -246,15 +246,18 @@ footer a:hover {
   <nav>
     <a href="index.html">Főoldal</a>
     <a href="kalandok.html">Kalandok</a>
-    <a href="szakmai.html" >Adatelemzés</a>
+    <a href="szakmai.html">Adatelemzés</a>
     <a href="eloadasok.html">Előadások</a>
     <a href="media.html">Média</a>
   </nav>
-  
-  <div class="hero-bg-iframe">
-    <iframe src="https://drive.google.com/file/d/10F8BEELivoSir_p_WmZP-nwuvZlJ7U7P/preview" allow="autoplay"></iframe>
-  </div>
-  
+
+  <img
+    class="hero-bg-img"
+    src="https://lh3.googleusercontent.com/d/10F8BEELivoSir_p_WmZP-nwuvZlJ7U7P"
+    alt="Island Peak háttérkép"
+    loading="eager"
+  >
+
   <div class="hero-content">
     <h1>Island Peak siker asztmásan</h1>
     <p class="hero-date">2026</p>
@@ -263,8 +266,7 @@ footer a:hover {
 
 <!-- CONTENT -->
 <div class="container">
-  
-  <!-- BAKU SECTION -->
+
   <h2 class="section-title">Island Peak (6160m-6189m)</h2>
   <p class="story-text">
 2025-ben egy sikertelen Everest Base Camp (5364m) túra után (4900m-ig jutottam) diagnosztizáltak asztmával. Még a diagnozis elött eldöntöttem, hogy ha már nem sikerült az 5364m akkor felmegyek a Kilimandzsáró csúcsára (5895m). A diagnózis sem tántorított el az ötlettöl. Felkerestem Dr. Neszmélyi Emilt (Kétszeres palackos Everest mászó, Felfedező Grand Slam résztvevő, aki nem mellesleg szakedző is), aki szintén asztmásan mászik hegyet, hogy segítsen felkészülni a Kilimandzsáróra. A felkészülés eredményeként 2026 januárjában fent álltam a Kilimandzsáró csúcsán.<br>
@@ -273,172 +275,148 @@ Kezdetét is vette a projekt előkészítése és 2026 októberére minden össz
 Az út során a napos időben gyorsan haladtunk, mind a kezelt asztmámnak, mind pedig a felkészülésemnek köszönhetően.<br>
 Lhakpa Sherpa nyolcszor mászta meg a Mount Everestet, háromszor a Mt. Cho-Oyu-t, kétszer a Manaslu-t, kétszer a Lhotse-t, egyszer a Kanchanjunga-t, egyszer a Himlung-ot, 13-szor az Ama Dablam-ot, valamint többször az Island Peak-et, a Lobuche Peak-et és a Mera Peak-et.
   </p>
-  
+
   <div class="image-grid">
     <div class="image-card">
       <div class="image-frame">
-        <iframe src="https://drive.google.com/file/d/1zs0I-_LPVy8bU1V_Tt384g0pFw1LzPyd/preview" allow="autoplay"></iframe>
+        <img src="https://lh3.googleusercontent.com/d/1zs0I-_LPVy8bU1V_Tt384g0pFw1LzPyd" alt="Island Peak (oklevél szerint 6160m, más források szerint 6189m)" loading="lazy">
       </div>
       <div class="image-caption">Island Peak (oklevél szerint 6160m, más források szerint 6189m)</div>
     </div>
 
     <div class="image-card">
       <div class="image-frame">
-        <iframe src="https://drive.google.com/file/d/1L1hxKzBLGALk1hPEEicWTzCxNnUEZtX-/preview" allow="autoplay"></iframe>
+        <img src="https://lh3.googleusercontent.com/d/1L1hxKzBLGALk1hPEEicWTzCxNnUEZtX-" alt="Elöttünk az Island Peak alaptáborának sátrai (5100m)" loading="lazy">
       </div>
       <div class="image-caption">Elöttünk az Island Peak alaptáborának sátrai (5100m)</div>
     </div>
-
   </div>
-  
 
-   <p class="story-text">
+  <p class="story-text">
 Ebédre értünk az alaptáborba. Megettem a zöldséges sült rizsemet, majd átnéztük a felszerelést mi az ami jön velem éjjel és mi az ami itt marad. Gyakoroltuk még egy kicsit az eszközhasználatot, majd bekuckóztam délutáni szunyára a napsütötte sátorban. 17:00 fele hallom a nevemet. "Liza! Vacsora." Gyomrom nagy részét az ebéd foglalta el, szóval nem sokat ettem. Utána lehetett pihenni este 11ig.<br>
 Vacsora után megnéztük a naplementét, majd elővettem a vastagabb hálózsákomat, beállítottam az órám 22:50re és újrakezdtem volna az alvást, ha nem ment volna ki az álom a szememböl. Igy egy több órás forgolódással töltöttem az időt 22:50ig.
   </p>
-  
+
   <div class="image-grid">
     <div class="image-card">
       <div class="image-frame">
-        <iframe src="https://drive.google.com/file/d/1Cnf6nMBqfZPMaNzIBHe_VIB6PWZk0T3u/preview" allow="autoplay"></iframe>
+        <img src="https://lh3.googleusercontent.com/d/1Cnf6nMBqfZPMaNzIBHe_VIB6PWZk0T3u" alt="Teázás az étkezősátorban" loading="lazy">
       </div>
       <div class="image-caption">Teázás az étkezősátorban</div>
     </div>
 
     <div class="image-card">
       <div class="image-frame">
-        <iframe src="https://drive.google.com/file/d/10AbJ5gpjZacbOcTS-OKSC5W6S8HajNU8/preview" allow="autoplay"></iframe>
+        <img src="https://lh3.googleusercontent.com/d/10AbJ5gpjZacbOcTS-OKSC5W6S8HajNU8" alt="Naplemente az Island Peak Base Camp-böl (5100m)" loading="lazy">
       </div>
       <div class="image-caption">Naplemente az Island Peak Base Camp-böl (5100m)</div>
     </div>
-
   </div>
 
-  
-
-   <p class="story-text">
+  <p class="story-text">
 22:50kor ébresztett a telefonom, 23:00kor meg már az étkező sátorban ültem. Nem vàgytam a tükörtojásra két toasttal, inkább elmajszoltam egy kis kekszet meg egy Snickerst. Aztàn mégis megettem a tükörtojást néhány falatt toast kenyérrel. Felvettem a beülőmet, magamra akaszgattam a felszerelést és pontban 24:00kor elhagytuk az alaptábort.<br>
 Fejben felosztottam a magasságot és mindig az adott szakasz végére koncentráltam. Első szakasz vége a High Camp (5400m). Egy darabig szintben haladtunk, majd egy bal kanyarral elindultunk felfele a "semmibe", ahol pislákoltak a fejlámpák a fejem felett.<br><br>
-Próbáltam kontrollálni a légzésem, ami itt még jól sikerült, csak lassítani kellett a tempón. Folyamatosan megelőztek mások, de az egómat én nem csomagoltam el, szóval mindenkit illedelmesen előre engedtem. Lhakpa szólt, hogy elérkeztünk a High Camp-hez. Oké, következő cél a Crampon Point (kb. 5700m), azaz ahol fel kell venni a hágóvasat. A High Camp-től felfele már nemcsak gyalogolni kellett, hanem meredek sziklás terepen nagyokat lépni a sziklára, illetve esetenként mászni. Ekkor esett le a szervezetemnek, hogy én egyáltalán nem a Budai-hegyekben vagyok és elkezdtem szabálytalanul kapkodni a levegőt. Taktikàt váltottam: 3-5 minél kisebb lépés kontrollált levegővétellel, utána zihálhattam, ahogy a szervezetem akarta. A kontrollált légzéses lépésszám a magasság növekedésével csökkent, a zihálások időtartalma nőtt, a Crampon Point mint szakaszhatár meg nagyon nem akart közeledni. Világosodott mire felértünk a Crampon Point-hoz (kb 5700m). Én annyira a légzésemmel voltam elfoglalva, hogy ezt csak ott realizáltam; illetve azt is hogy elgémberedtek az ujjaim a hidegben a minusz 7fokot is bíró kesztyűben. Hegyivezetőm gyorsan rámadta a vastag kesztyüt, hogy ameddig ő kipakolja a felszerelést, addig én életet leheljek az ujjaimba. 
+Próbáltam kontrollálni a légzésem, ami itt még jól sikerült, csak lassítani kellett a tempón. Folyamatosan megelőztek mások, de az egómat én nem csomagoltam el, szóval mindenkit illedelmesen előre engedtem. Lhakpa szólt, hogy elérkeztünk a High Camp-hez. Oké, következő cél a Crampon Point (kb. 5700m), azaz ahol fel kell venni a hágóvasat. A High Camp-től felfele már nemcsak gyalogolni kellett, hanem meredek sziklás terepen nagyokat lépni a sziklára, illetve esetenként mászni. Ekkor esett le a szervezetemnek, hogy én egyáltalán nem a Budai-hegyekben vagyok és elkezdtem szabálytalanul kapkodni a levegőt. Taktikàt váltottam: 3-5 minél kisebb lépés kontrollált levegővétellel, utána zihálhattam, ahogy a szervezetem akarta. A kontrollált légzéses lépésszám a magasság növekedésével csökkent, a zihálások időtartalma nőtt, a Crampon Point mint szakaszhatár meg nagyon nem akart közeledni. Világosodott mire felértünk a Crampon Point-hoz (kb 5700m). Én annyira a légzésemmel voltam elfoglalva, hogy ezt csak ott realizáltam; illetve azt is hogy elgémberedtek az ujjaim a hidegben a minusz 7fokot is bíró kesztyűben. Hegyivezetőm gyorsan rámadta a vastag kesztyüt, hogy ameddig ő kipakolja a felszerelést, addig én életet leheljek az ujjaimba.
   </p>
-  
+
   <div class="image-grid">
     <div class="image-card">
       <div class="image-frame">
-        <iframe src="https://drive.google.com/file/d/1mpSf5aGN_x_voZnEBa6CUZS7PHO8KBev/preview" allow="autoplay"></iframe>
+        <img src="https://lh3.googleusercontent.com/d/1mpSf5aGN_x_voZnEBa6CUZS7PHO8KBev" alt="Visszanézve az alaptáborra éjfél után nem sokkal" loading="lazy">
       </div>
       <div class="image-caption">Visszanézve az alaptáborra éjfél után nem sokkal</div>
     </div>
 
     <div class="image-card">
-      <div class="image-frame">
-        <iframe src="https://drive.google.com/file/d/1cldjU4D0N4fBgzz23_9qIL8MOdFMel8G/preview" allow="autoplay"></iframe>
+      <div class="image-frame portrait">
+        <img src="https://lh3.googleusercontent.com/d/1cldjU4D0N4fBgzz23_9qIL8MOdFMel8G" alt="A Crampon Pont felé világítok a sötétben (photo by Lhakpa)" loading="lazy">
       </div>
       <div class="image-caption">A Crampon Pont felé világítok a sötétben (photo by Lhakpa)</div>
     </div>
-
   </div>
 
-
-
-   <p class="story-text">
+  <p class="story-text">
 A hágóvas felcsatolása után hegyivezetőm rövid pórázra fogott és átkeltünk egy szintben haladó gleccser szakaszon. Itt újra tudtam 5 kontrollált légzéses lépést is haladni. Örömöm nem tartott sokàig ugyanis felémtornyosult egy jég-hófal, amit fix kötélen meg kellett mászni. Ha ez 4000m-rel alacsonyabban áll előttem, akkor boldogan indultam volna felfele. Elmorzsoltam egy könnycseppet és megbeszéltem magammal, hogy 5 lépésenként pihi, különben kifulladok. 3 lépés lett belöle, majd 2. A következő hegy-gerincen egyensulyozós szakasz felüdülés volt számomra a két oldalt tátongó szakadékkal együtt is.<br>
 Azután elérkeztünk a meredek, jeges-havas-sziklás mászós szakaszokhoz. Ott már nem csak egy könnycseppet morzsoltam el, hanem nagyon sokat, mert tudtam, hogy minden egyes nagyobb erőkifejtéssel járó mozdulat legyen az egy felfele lépés vagy karból húzás gyors felületes légzésre és megállásra késztet.<br><br>
 Itt már nem is probálkoztam az 5 kontrollált légzéses lépéssel. Legyen maximum 3 lépés majd zihálás. Egyszer csak felérek a gerincre. Nem néztem időt. Lépésenként haladtam. Néha felnéztem milyen messze van még a gerinc. Nagyon messze volt és nagyon lassan közeledett.<br>
-Felérve a gerincre társam jobbra mutatott, hogy már csak azon a meredek hólépcsőn kell felsétálni a csúcsig. Ühüm, ezt most megbeszélem magammal. Olyan mint a maratonnak az utolsó kilométere - "soha nincs vége". Oké, legyen 10 kontrollált légzéses lépés. 3 majd 2 lett. Akkor ez így marad, ebből nem lesz Rocky Balboa kéz lendítés és ugrás. Az utolsó 5 lépést egyben tettem meg, aminek következtében nem csak a látványtol állt el a lélegzetem, hanem az erölködéstöl is.<br> 
- 2026.10.28 reggel 8:30 tájékán értünk fel az Island Peak 6160m magas csúcsára.<br>
+Felérve a gerincre társam jobbra mutatott, hogy már csak azon a meredek hólépcsőn kell felsétálni a csúcsig. Ühüm, ezt most megbeszélem magammal. Olyan mint a maratonnak az utolsó kilométere - "soha nincs vége". Oké, legyen 10 kontrollált légzéses lépés. 3 majd 2 lett. Akkor ez így marad, ebből nem lesz Rocky Balboa kéz lendítés és ugrás. Az utolsó 5 lépést egyben tettem meg, aminek következtében nem csak a látványtol állt el a lélegzetem, hanem az erölködéstöl is.<br>
+2026.10.28 reggel 8:30 tájékán értünk fel az Island Peak 6160m magas csúcsára.<br>
 Vízszintesbe is helyeztem magam egy kis időre, ami megeröltető futások után is segít a kontrollált légzés visszaállitásában.
   </p>
-  
+
   <div class="image-grid">
     <div class="image-card">
-      <div class="image-frame">
-        <iframe src="https://drive.google.com/file/d/1qdDdsgepAQ2AnJmDH3RrTZ40N7v3ANIj/preview" allow="autoplay"></iframe>
+      <div class="image-frame portrait">
+        <img src="https://lh3.googleusercontent.com/d/1qdDdsgepAQ2AnJmDH3RrTZ40N7v3ANIj" alt="Könnycseppmorzsolásaim helyszíne (photo by Lhakpa)" loading="lazy">
       </div>
       <div class="image-caption">Könnycseppmorzsolásaim helyszíne (photo by Lhakpa)</div>
     </div>
 
     <div class="image-card">
       <div class="image-frame">
-        <iframe src="https://drive.google.com/file/d/1iScndS7CGHOQH_VkHQaKKB9UPG0RniMw/preview" allow="autoplay"></iframe>
+        <img src="https://lh3.googleusercontent.com/d/1iScndS7CGHOQH_VkHQaKKB9UPG0RniMw" alt="Island Peak (6160m) tetejéről a látvány" loading="lazy">
       </div>
       <div class="image-caption">Island Peak (6160m) tetejéről a látvány</div>
     </div>
-
   </div>
-
 
   <div class="image-grid">
     <div class="image-card">
       <div class="image-frame">
-        <iframe src="https://drive.google.com/file/d/1pqf3pv5sQa2YOB5LoT8QfAOmKHUFGKrX/preview" allow="autoplay"></iframe>
+        <img src="https://lh3.googleusercontent.com/d/1pqf3pv5sQa2YOB5LoT8QfAOmKHUFGKrX" alt="Island Peak csúcsfoto (6160m)" loading="lazy">
       </div>
       <div class="image-caption">Island Peak csúcsfoto (6160m)</div>
     </div>
 
     <div class="image-card">
-      <div class="image-frame">
-        <iframe src="https://drive.google.com/file/d/12S4lJwhmTV_P2yW2mf3xIeNY0pszj6pI/preview" allow="autoplay"></iframe>
+      <div class="image-frame portrait">
+        <img src="https://lh3.googleusercontent.com/d/12S4lJwhmTV_P2yW2mf3xIeNY0pszj6pI" alt="Island Peak csúcsfoto másik szemszögből" loading="lazy">
       </div>
       <div class="image-caption">Island Peak csúcsfoto másik szemszögből</div>
     </div>
-
   </div>
-
 
   <div class="image-grid">
     <div class="image-card">
       <div class="image-frame">
-        <iframe src="https://drive.google.com/file/d/1SVPMxawYliGCiXkDSz-hbF6G6j7U1-Mw/preview" allow="autoplay"></iframe>
+        <img src="https://lh3.googleusercontent.com/d/1SVPMxawYliGCiXkDSz-hbF6G6j7U1-Mw" alt="Island Peak társas csúcsfotó (photo by Lhakpa)" loading="lazy">
       </div>
       <div class="image-caption">Island Peak társas csúcsfotó (photo by Lhakpa)</div>
     </div>
 
     <div class="image-card">
       <div class="image-frame">
-        <iframe src="https://drive.google.com/file/d/1DEipFPmqHfWbF4Vnj3WEgWzvBUDUlqlf/preview" allow="autoplay"></iframe>
+        <img src="https://lh3.googleusercontent.com/d/1DEipFPmqHfWbF4Vnj3WEgWzvBUDUlqlf" alt="Hivatalos oklevél az Island Peak mászásról" loading="lazy">
       </div>
       <div class="image-caption">Hivatalos oklevél az Island Peak mászásról</div>
     </div>
-
   </div>
 
-
-   <p class="story-text">
+  <p class="story-text">
 Mondanám, hogy minden jó, ha a vége jó, de innen vissza is kellett menni, nemcsak az alaptáborig (5100m), hanem Chhukung-ba (4730m). Oh, lefele majd könnyebb lesz, tudok majd 10 lépésenként haladni. Nem. Ugyanúgy 3 lépésenként haladtam a Crampon Point-ig (kb. 5700m), viszont màr tudtam figyelni a környezetre, a gleccserhasadékokra és szép világoskék színeikre.<br><br>
 A Crampon Pointnál levettük a hágóvasat, ettünk, ittunk valamennyit majd elindultunk a sziklás, köves ösvényen lefele, én 10 lépésenként meg-meg állva zihálni. 13:40 körül értünk a sátramhoz. Kértem 1óra alvás időt, fél óra pakolási időt mielött elindulunk még majdnem 400m szintet lefelé. Ebédet? Azt nem kértem, nem volt erőm rágni. Chhukungba (4730m) még sötétedés előtt leértünk. Asztmás sorstársaim közül volt, akinek nem sikerült feljutnia ugyanerre a csúcsra
-       <a href="https://www.mozgasvilag.hu/hegymaszas/hirek/az-island-peak-megevett-reggelire" 
-   target="_blank" 
-   rel="az-island-peak-megevett-reggelire">
-   [https://www.mozgasvilag.hu/hegymaszas/hirek/az-island-peak-megevett-reggelire].
-</a><br>
+    <a href="https://www.mozgasvilag.hu/hegymaszas/hirek/az-island-peak-megevett-reggelire" target="_blank" rel="noopener noreferrer">
+      [https://www.mozgasvilag.hu/hegymaszas/hirek/az-island-peak-megevett-reggelire].
+    </a><br>
 "Na igen, mit keres egy asztmás ötezer felett?" teszi fel a költői kérdést az említett cikkben a szerző.<br>
 Asztmásként szerethetem a hegyeket ugyanúgy, mint egy nem asztmás. Szerethetek minél magasabbról lenézni a tájra. Szerethetek egyéni magassági csúcsokat megdönteni - nézni hol hogyan reagál a szervezetem és ha előjön valami szokatlan, akkor utánajárni hogy mi okozza. Nekem az asztmám is így derült ki.
   </p>
-  
+
   <div class="image-grid">
     <div class="image-card">
-      <div class="image-frame">
-        <iframe src="https://drive.google.com/file/d/1lSpfW7tpzRH6i_7TMzSxL6-HKJzT0dJ6/preview" allow="autoplay"></iframe>
+      <div class="image-frame portrait">
+        <img src="https://lh3.googleusercontent.com/d/1lSpfW7tpzRH6i_7TMzSxL6-HKJzT0dJ6" alt="Ereszkedés lefele az egyik jég-hófalon (photo by Lhakpa)" loading="lazy">
       </div>
       <div class="image-caption">Ereszkedés lefele az egyik jég-hófalon (photo by Lhakpa)</div>
     </div>
 
     <div class="image-card">
-      <div class="image-frame">
-        <iframe src="https://drive.google.com/file/d/1FgIhGUt9d_W4qFB4QeBz97JVM8tv71xE/preview" allow="autoplay"></iframe>
+      <div class="image-frame portrait">
+        <img src="https://lh3.googleusercontent.com/d/1FgIhGUt9d_W4qFB4QeBz97JVM8tv71xE" alt="Az Island Peak alaptáborát (5100m) elhagyva Chhukung (4730m) felé menet (photo by Lhakpa)" loading="lazy">
       </div>
       <div class="image-caption">Az Island Peak alaptáborát (5100m) elhagyva Chhukung (4730m) felé menet (photo by Lhakpa)</div>
     </div>
-
   </div>
-
-
-
-
-
-
-
 
 </div>
 
