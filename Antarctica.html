@@ -6,19 +6,28 @@
   <meta name="description" content="Utazásom Antarktisz - Antarctica területén: személyes történetek, kalandok, fotók és élmények.">
   <meta name="keywords" content="Antarktisz, Antarctica, Neco-harbour, utazás">
   <meta name="author" content="Pelyhe Liza">
-  <meta property="og:title" content=Antarktisz - Antarctica • Kalandok • Dr. Pelyhe Liza">
+  <meta property="og:title" content="Antarktisz - Antarctica • Kalandok • Dr. Pelyhe Liza">
   <meta property="og:description" content="Utazásom Antarktisz - Antarctica területén: személyes történetek, kalandok, fotók és élmények.">
-  <meta property="og:image" content="https://drive.google.com/uc?id=1_UhLBZp1IS8UypOtwJJr0L4I5UOD0NUF">
+  <meta property="og:image" content="https://lh3.googleusercontent.com/d/1_UhLBZp1IS8UypOtwJJr0L4I5UOD0NUF">
   <meta property="og:type" content="website">
   <title>Antarktisz - Antarctica • Kalandok • Dr. Pelyhe Liza</title>
 
-	<link rel="up" href="kalandok.html">
-<link rel="prev" href="kalandok.html">
+  <link rel="up" href="kalandok.html">
+  <link rel="prev" href="kalandok.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap">
 
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7ZN25955BY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7ZN25955BY');
+  </script>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
-
 :root {
   --primary: #0f4c75;
   --accent: #3282b8;
@@ -52,25 +61,14 @@ body {
   background: linear-gradient(135deg, #0f4c75 0%, #0a2540 100%);
 }
 
-.hero-bg-iframe {
+.hero-bg-img {
   position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 100vw;
-  height: 100vh;
-  min-width: 100%;
-  min-height: 100%;
-  transform: translate(-50%, -50%) scale(1.1);
-  pointer-events: none;
-  opacity: 0.35;
-  z-index: 0;
-}
-
-
-.hero-bg-iframe iframe {
+  inset: 0;
   width: 100%;
   height: 100%;
-  border: none;
+  object-fit: cover;
+  opacity: 0.35;
+  z-index: 0;
 }
 
 .hero-content {
@@ -123,7 +121,6 @@ nav a:hover {
   color: var(--accent);
 }
 
-
 /* CONTENT */
 .container {
   max-width: 1200px;
@@ -147,6 +144,18 @@ nav a:hover {
   max-width: 800px;
 }
 
+.story-text a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1.5px solid var(--accent);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.story-text a:hover {
+  color: var(--accent);
+}
+
 /* IMAGE GRID */
 .image-grid {
   display: grid;
@@ -159,8 +168,9 @@ nav a:hover {
   position: relative;
   border-radius: 8px;
   overflow: hidden;
+  background: white;
   box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-  transition: all 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .image-card:hover {
@@ -173,12 +183,14 @@ nav a:hover {
   aspect-ratio: 4 / 3;
   position: relative;
   overflow: hidden;
+  background: #e5e7eb;
 }
 
-.image-frame iframe {
+.image-frame img {
   width: 100%;
   height: 100%;
-  border: none;
+  object-fit: cover;
+  display: block;
 }
 
 .image-caption {
@@ -213,30 +225,21 @@ footer a:hover {
     gap: 12px;
     padding: 15px;
   }
-  
+
   nav a {
     font-size: 0.95rem;
   }
-  
+
   .hero-content {
     padding-top: 80px;
   }
-  
+
   .image-grid {
     grid-template-columns: 1fr;
   }
 }
 </style>
 </head>
-
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-7ZN25955BY"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-7ZN25955BY');
-</script>
 
 <body>
 
@@ -245,15 +248,18 @@ footer a:hover {
   <nav>
     <a href="index.html">Főoldal</a>
     <a href="kalandok.html">Kalandok</a>
-    <a href="szakmai.html" >Adatelemzés</a>
+    <a href="szakmai.html">Adatelemzés</a>
     <a href="eloadasok.html">Előadások</a>
     <a href="media.html">Média</a>
   </nav>
-  
-  <div class="hero-bg-iframe">
-    <iframe src="https://drive.google.com/file/d/1_UhLBZp1IS8UypOtwJJr0L4I5UOD0NUF/preview" allow="autoplay"></iframe>
-  </div>
-  
+
+  <img
+    class="hero-bg-img"
+    src="https://lh3.googleusercontent.com/d/1_UhLBZp1IS8UypOtwJJr0L4I5UOD0NUF"
+    alt="Antarktisz - Antarctica"
+    loading="eager"
+  >
+
   <div class="hero-content">
     <h1>Antarktisz - Antarctica</h1>
     <p class="hero-date">Utazás dátuma: 2024. 03. 13 - 2024. 03. 22</p>
@@ -262,24 +268,21 @@ footer a:hover {
 
 <!-- CONTENT -->
 <div class="container">
-  
-  <!-- BAKU SECTION -->
+
   <h2 class="section-title">Antarktisz - Antarctica - Túl a világ végén</h2>
   <p class="story-text">
-    Folyamatban..
+    Erről az útról nem készül külön írásos beszámoló – a Drake-átjáró, a viharok és a hetedik kontinens történeteit szóban, képes előadás formájában mondom el. Ha meghívnál egy eseményre, nézd meg az <a href="eloadasok.html">előadás témáimat</a>, vagy írj közvetlenül a <a href="mailto:liza@drpelyheliza.hu?subject=Antarktisz%20el%C5%91ad%C3%A1s%20%C3%A9rdekl%C5%91d%C3%A9s">liza@drpelyheliza.hu</a> címre.
   </p>
- 
+
   <div class="image-grid">
     <div class="image-card">
       <div class="image-frame">
-        <iframe src="https://drive.google.com/file/d/1JeidX01Y3ofK7fQFuWSfhBVd3oSaz1TQ/preview" allow="autoplay"></iframe>
+        <img src="https://lh3.googleusercontent.com/d/1JeidX01Y3ofK7fQFuWSfhBVd3oSaz1TQ" alt="Dr. Pelyhe Liza az Antarktisz-on" loading="lazy">
       </div>
       <div class="image-caption">Dr. Pelyhe Liza az Antarktisz-on</div>
     </div>
   </div>
 
-
-  
 </div>
 
 <!-- FOOTER -->
@@ -288,5 +291,7 @@ footer a:hover {
 </footer>
 
 </body>
-
 </html>
+```[cite: 1, 2, 3]
+
+Megjegyzés: ha a `1_UhLBZp1IS8UypOtwJJr0L4I5UOD0NUF` vagy a `1JeidX01Y3ofK7fQFuWSfhBVd3oSaz1TQ` Drive-fájl jogosultsága nem „Bárki, akinek megvan a link”, akkor az `[lh3.googleusercontent.com/d/](https://lh3.googleusercontent.com/d/)...` címek is törött képet adnak, ezért ezt feltöltés után érdemes egy privát ablakban gyorsan ellenőrizni.
