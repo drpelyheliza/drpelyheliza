@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="description" content="Új-Zéland északi szigete: személyes történetek, kalandok, fotók és élmények.">
+  <meta name="keywords" content="Új-Zéland északi szigete, Új-Zéland, utazás, Auckland, Rotorua, Wai-O-Tapu">
+  <meta name="author" content="Pelyhe Liza">
+  <meta property="og:title" content="Új-Zéland északi szigete • Kalandok • Dr. Pelyhe Liza">
+  <meta property="og:description" content="Új-Zéland északi szigete: személyes történetek, kalandok, fotók és élmények.">
+  <meta property="og:image" content="https://lh3.googleusercontent.com/d/16XGeScEO8sKkdgFV17C1hugFplPsnOCe">
+  <meta property="og:type" content="website">
+  <title>Új-Zéland északi szigete • Kalandok • Dr. Pelyhe Liza</title>
+
+  <link rel="up" href="kalandok.html">
+  <link rel="prev" href="kalandok.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7ZN25955BY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7ZN25955BY');
+  </script>
+
+<style>
+:root {
+  --primary: #0f4c75;
+  --accent: #3282b8;
+  --dark: #0a2540;
+  --light: #f8f9fa;
+  --gray: #6b7280;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Crimson Text', serif;
+  line-height: 1.7;
+  color: var(--dark);
+  background: var(--light);
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 75vh;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0f4c75 0%, #0a2540 100%);
+}
+
+.hero-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background-color: #111827;
+  opacity: 0.55;
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  max-width: 900px;
+  padding: 0 30px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+  font-weight: 900;
+  margin-bottom: 15px;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.hero-date {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  font-style: italic;
+}
+
+nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  z-index: 10;
+  padding: 25px 30px;
+  background: rgba(0,0,0,0.2);
+  backdrop-filter: blur(10px);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: all 0.3s ease;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* CONTENT */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 30px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: var(--primary);
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 3px solid var(--accent);
+}
+
+.story-text {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  margin-bottom: 50px;
+  max-width: 800px;
+  text-align: justify;
+}
+
+/* IMAGE GRID */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  margin: 50px 0;
+}
+
+.image-card {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.image-frame {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  position: relative;
+  overflow: hidden;
+  background: #e5e7eb;
+}
+
+.image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Álló képekhez: ugyanolyan 4:3 keret, levágás nélkül, sötét csíkkal kétoldalt */
+.image-frame.portrait {
+  background: #111827;
+}
+
+.image-frame.portrait img {
+  object-fit: contain;
+}
+
+.image-caption {
+  padding: 15px;
+  background: white;
+  font-size: 1rem;
+  color: var(--gray);
+  font-style: italic;
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  background: var(--dark);
+  color: white;
+  padding: 40px 30px;
+  text-align: center;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px;
+  }
+
+  nav a {
+    font-size: 0.95rem;
+  }
+
+  .hero-content {
+    padding-top: 80px;
+  }
+
+  .image-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <nav>
+    <a href="index.html">Főoldal</a>
+    <a href="kalandok.html">Kalandok</a>
+    <a href="szakmai.html">Adatelemzés</a>
+    <a href="eloadasok.html">Előadások</a>
+    <a href="media.html">Média</a>
+  </nav>
+
+  <img
+    class="hero-bg-img"
+    src="https://lh3.googleusercontent.com/d/16XGeScEO8sKkdgFV17C1hugFplPsnOCe"
+    alt="Auckland Harbour Bridge - Új-Zéland északi szigete háttérkép"
+    loading="eager"
+  >
+
+  <div class="hero-content">
+    <h1>Új-Zéland északi szigete</h1>
+    <p class="hero-date">Utazás dátuma: 2025</p> <!-- 2025. 10. 25 - 2025. 10. 27 -->
+  </div>
+</section>
+
+<!-- CONTENT -->
+<div class="container">
+
+  <!-- ROTORUA -->
+  <h2 class="section-title">Rotorua</h2>
+  <p class="story-text">
+    Új-Zéland déli szigetén Te Anau-ból indult a nap egy 2 és fél órás buszozással Queenstown-ig, majd egy majdnem 2 órás repülőút következett Aucklandig, és onnan még egy 3 és fél órás buszút Rotoruába.
+      <a href="https://drpelyheliza.github.io/drpelyheliza/Del_Uj-Zeland_NyugatiPart.html" target="_blank" rel="noopener noreferrer">
+   👉 Új-Zéland déli szigete – Nyugati part utazásomhoz kattints ide
+</a><br>
+      <a href="https://drpelyheliza.github.io/drpelyheliza/Del_Uj-Zeland_KeletiPart.html" target="_blank" rel="noopener noreferrer">
+   👉 Új-Zéland déli szigete – Keleti part utazásomhoz kattints ide
+</a>
+<br>
+Én kellőképpen megzuhantam az utazás végére és alig vártam, hogy a városban sétálgassak kicsikét. Másnap hajnalban még egy félmaratoni távot is futottam, csakhogy helyreálljon a világ rendje. Rotorua egy kedves kisváros geotermikus területekkel és a hozzájuk kapcsolódó kénes illattal. A Wai-O-Tapu geotermikus parkban láttam a Lady-Knox gejzír szappannal történő beindítását (aki látott már "igazi" gejzírt, azt annyire ez a színház nem hatja meg), illetve az egyik séta útja mentén a pezsgő medencét, az ördög fürdőkádját és egyéb iszap- és geotermikus medencéket. A területet átlengte a rothadó tojásokhoz hasonló jellegzetes kénszag.<br>A vörösfenyő ősi erdőről és a lombkoronasétányról (Redwoods Treewalk) nincsen érdemi fotóm, de ott tényleg van értelme a lombkorona sétánynak (20 méter magasan). Voltam autentikus maori faluban is tipikus turistás show-n - színvonalas volt, finom vacsorával (a célnak megfelelt).
+  </p>
+
+  <div class="image-grid">
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1NaPoGSquSHLGjDacCu0KCkclX9xpPjQd" alt="Rotorua - kormányzati kert egyik szobra" loading="lazy">
+      </div>
+      <div class="image-caption">Rotorua - kormányzati kert egyik szobra</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1cx0pPoFwaBAy23Bs64WGMBLBeQdVwf_s" alt="Wai-O-Tapu geotermikus park - 'pezsgő medencéje' (The Champagne Pool)" loading="lazy">
+      </div>
+      <div class="image-caption">Wai-O-Tapu geotermikus park - "pezsgő medencéje" (The Champagne Pool)</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1sugchEmKbOMC3wqLNgqXUg5tYW8KDBbb" alt="Wai-O-Tapu geotermikus park - 'Az ördög fürdőkádja' (The Devil’s Bathtub)" loading="lazy">
+      </div>
+      <div class="image-caption">Wai-O-Tapu geotermikus park - "Az ördög fürdőkádja" (The Devil’s Bathtub)</div>
+    </div>
+  </div>
+
+  <!-- HOBBITON -->
+  <h2 class="section-title">Hobbiton</h2>
+
+  <div class="image-grid">
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1lLH3s74stlHmY-sZyrWVB0cfuQJal8a-" alt="Hobbiton környéke" loading="lazy">
+      </div>
+      <div class="image-caption">Hobbiton környéke</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1gHKmKqSFeVQr8E7aeonTEgeNccAQSQnZ" alt="Hobbiton egyik háza" loading="lazy">
+      </div>
+      <div class="image-caption">Hobbiton egyik háza</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1kvaHBZHrtKvXYNOqrjIlctY3Zofmwqtt" alt="Hobbiton egyik széle" loading="lazy">
+      </div>
+      <div class="image-caption">Hobbiton egyik széle</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1-0DX1mFPbilPKbqzdjKv2sq3Wk6ByUYd" alt="Hobbit házas fotótéma" loading="lazy">
+      </div>
+      <div class="image-caption">Hobbit házas fotótéma</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1ol8GsSvec8vPlG4iDr5Y2_9w_gmugblg" alt="Hobbiton másik perspektívából" loading="lazy">
+      </div>
+      <div class="image-caption">Hobbiton másik perspektívából</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/19amIxftCROhwtqVoTe9DTW0muhOooK5H" alt="Zsáklak, Hobbitfalva: Bilbó, majd később Zsákos Frodó lakhelye" loading="lazy">
+      </div>
+      <div class="image-caption">Zsáklak, Hobbitfalva: Bilbó, majd később Zsákos Frodó lakhelye</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1wI7cTSsqaNmKsa6O-qDZ-7-wRtr4x6Ow" alt="Hobbitonban ide lehetett bemenni" loading="lazy">
+      </div>
+      <div class="image-caption">Hobbitonban ide lehetett bemenni</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1AlTkHzeKEgEgeDW7fh2K_bgrNt7cUrTI" alt="Hobbitonban ide is be lehetett menni (egyet lehetett csak választani)" loading="lazy">
+      </div>
+      <div class="image-caption">Hobbitonban ide is be lehetett menni (egyet lehetett csak választani)</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1syKQ91BT_FS85fXnPMrFIyWhQaKf-SdG" alt="Belépve egy hobbit lakba" loading="lazy">
+      </div>
+      <div class="image-caption">Belépve egy hobbit lakba</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1wVxHtqV98DpQHMweznMn821NrydnUU2y" alt="Lehuppantam kicsikét egy hobbit lakban" loading="lazy">
+      </div>
+      <div class="image-caption">Lehuppantam kicsikét egy hobbit lakban</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1WZ38ChFWjv5KcXUFjUzDx6JUCnMNO8ve" alt="Hobbitonban - Old Mill" loading="lazy">
+      </div>
+      <div class="image-caption">Hobbitonban - Old Mill</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/12z6ZGeePKjLXBFaB9eiJMZYZYgTnK4Vv" alt="Próbáltam úgy fotózni hogy a munkagép ne lógjon bele a képbe" loading="lazy">
+      </div>
+      <div class="image-caption">Próbáltam úgy fotózni hogy a munkagép ne lógjon bele a képbe</div>
+    </div>
+  </div>
+
+  <!-- AUCKLAND -->
+  <h2 class="section-title">Auckland és a Harbour Bridge</h2>
+  <p class="story-text">
+    Lelövöm a "poént": Sydney-ben van Harbour Bridge és felmentem rá. <a href="https://drpelyheliza.github.io/drpelyheliza/Sydney_AyersRock_BlueMountains_Canberra_Melbourne.html" target="_blank" rel="noopener noreferrer">
+   👉 Sydney Harbour Bridge mászás képeiért kattints ide
+</a><br>
+Auckland-ben is van Harbour Bridge (egyharmada a Sydney hídnak) - evidens volt, hogy felmegyek rá. (Azt, hogy fel lehet menni, a bungee jumping-ra várva lestem ki egy reklámfilmből. <a href="https://drpelyheliza.github.io/drpelyheliza/Del_Uj-Zeland_NyugatiPart.html" target="_blank" rel="noopener noreferrer">
+   👉 Bungee jumping ugrásom képeiért kattints ide
+</a>)<br>
+A Harbour Bridge mászás előtt azért még hajnalban felfedeztem Aucklandet, utána pedig a TV torony 220 méteres magasságából is megtekintettem a várost. A reptérre indulás előtt még megnéztem a Muriwai Beach szula telepeit. Utána már "csak" egy 16 óra 10 perces és egy 6 órás repülőút választott el Budapesttől.<br>
+Ha lemaradtál volna, hogy honnan indult az egész majdnem egy hónapos utazás: <a href="https://drpelyheliza.github.io/drpelyheliza/Tasmania.html" target="_blank" rel="noopener noreferrer">
+   👉 Tasmánia-i utazásomhoz kattints ide
+</a>
+  </p>
+
+  <div class="image-grid">
+    <div class="image-card">
+      <div class="image-frame portrait">
+        <img src="https://lh3.googleusercontent.com/d/19f-g8DQ10T9tnldSDIESjS10hEohUVU7" alt="Auckland - Harbour Bridge teteje felé" loading="lazy">
+      </div>
+      <div class="image-caption">Auckland - Harbour Bridge teteje felé</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame portrait">
+        <img src="https://lh3.googleusercontent.com/d/16XGeScEO8sKkdgFV17C1hugFplPsnOCe" alt="Auckland - Harbour Bridge - tetején" loading="lazy">
+      </div>
+      <div class="image-caption">Auckland - Harbour Bridge - tetején</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame portrait">
+        <img src="https://lh3.googleusercontent.com/d/1aYi9UoqoFVYvhlbFkNivCnjPlXJqsvKe" alt="Auckland - Harbour Bridge teteje városi kilátással" loading="lazy">
+      </div>
+      <div class="image-caption">Auckland - Harbour Bridge teteje városi kilátással</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1Xf6D0ascpMO6-XFVSrfayw_AfNOnnbR7" alt="Auckland hajnalban" loading="lazy">
+      </div>
+      <div class="image-caption">Auckland hajnalban</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1covgkgRfL_2hI6kXaKN81D7L6Nqb6EhF" alt="Auckland-i napfelkelte" loading="lazy">
+      </div>
+      <div class="image-caption">Auckland-i napfelkelte</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1ayi-bxZXeXnKKERXdVD0uPIwdSmTeZck" alt="Auckland 220m magasból" loading="lazy">
+      </div>
+      <div class="image-caption">Auckland 220m magasból</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/1CjzMxa67mQ8JY65fZpMFpK7LmDitcoOo" alt="Észak Új-Zéland nyugati part - Muriwai Beach szula telepe (részlet)" loading="lazy">
+      </div>
+      <div class="image-caption">Észak Új-Zéland nyugati part - Muriwai Beach szula telepe (részlet)</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame">
+        <img src="https://lh3.googleusercontent.com/d/18rpDX8XTnYKJKYcMcOEyh-ROgdga4Xj-" alt="Észak Új-Zéland nyugati part - Muriwai Beach szula telepe (másik részlet)" loading="lazy">
+      </div>
+      <div class="image-caption">Észak Új-Zéland nyugati part - Muriwai Beach szula telepe (másik részlet)</div>
+    </div>
+
+    <div class="image-card">
+      <div class="image-frame portrait">
+        <img src="https://lh3.googleusercontent.com/d/1_MaGuRkVz3AvTQsuW7OVs9zZn1kelXA9" alt='Észak Új-Zéland nyugati part - "derékszögű" fa' loading="lazy">
+      </div>
+      <div class="image-caption">Észak Új-Zéland nyugati part - "derékszögű" fa</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Dr. Pelyhe Liza • <a href="mailto:liza@drpelyheliza.hu">liza@drpelyheliza.hu</a>
+</footer>
+
+</body>
+</html>
